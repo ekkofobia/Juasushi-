@@ -1,0 +1,2296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JuaSushi – Delivery de Sushi e Comida Chinesa em Juazeiro BA</title>
+<meta name="description" content="JuaSushi: o sushi mais amado de Juazeiro BA. Peça pelo WhatsApp – Combinados, Temaki, Hot Roll, Sashimi e Menu Chinês com entrega rápida.">
+<meta name="keywords" content="sushi Juazeiro, delivery sushi Juazeiro BA, JuaSushi, comida japonesa Juazeiro, comida chinesa Juazeiro, temaki, hot roll, sashimi, combinado sushi, delivery Juazeiro Bahia">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://juasushi.com.br/">
+
+<!-- Open Graph / WhatsApp / Facebook -->
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="JuaSushi – Delivery de Sushi em Juazeiro BA">
+<meta property="og:description" content="O sushi mais amado de Juazeiro BA. Combinados, Temaki, Hot Roll, Sashimi e Menu Chinês. Peça pelo WhatsApp!">
+<meta property="og:image" content="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80">
+<meta property="og:url" content="https://juasushi.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="JuaSushi">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JuaSushi – Delivery de Sushi em Juazeiro BA">
+<meta name="twitter:description" content="O sushi mais amado de Juazeiro BA. Peça pelo WhatsApp!">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "JuaSushi",
+  "description": "O sushi mais amado de Juazeiro BA. Delivery de sushi e comida chinesa com pedidos pelo WhatsApp.",
+  "url": "https://juasushi.com.br/",
+  "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80",
+  "servesCuisine": ["Japonesa", "Chinesa", "Sushi"],
+  "priceRange": "R$22–R$155",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Juazeiro",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Juazeiro"
+  },
+  "hasMap": "https://maps.google.com/?q=Juazeiro+BA",
+  "menu": "https://juasushi.com.br/",
+  "acceptsReservations": "False",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "Portuguese"
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--black:#0A0A0A;--dark:#111;--red:#C8102E;--red2:#E8192C;--gold:#D4A843;--white:#F8F5EF;--gray:#888;--card:#1A1A1A;--bg-sushi:#130405;--bg-chines:#1b1700}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--bg-sushi);color:var(--white);overflow-x:hidden}
+nav{position:sticky;top:0;left:0;right:0;z-index:100;padding:0 18px;height:54px;display:flex;align-items:center;justify-content:space-between;background:rgba(21,5,6,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-logo{font-family:"Noto Serif JP",serif;font-size:1.35rem;font-weight:900}.nav-logo span{color:var(--red)}
+.nav-btn{background:var(--red);color:#fff;border:none;padding:7px 17px;border-radius:50px;font-size:.83rem;font-weight:600;cursor:pointer}
+.sticky-cats{background:rgba(21,5,6,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07);padding:7px 12px 7px;}
+.sticky-cats.is-stuck{position:fixed;top:54px;left:0;right:0;z-index:99;}
+.sticky-cats-spacer{display:none;}
+.sticky-cats-spacer.visible{display:block;}
+
+/* OVERLAY MODAL */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.86);z-index:1100;display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(5px)}
+.overlay.open{display:flex}
+.modal{background:var(--dark);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:26px 22px;max-width:360px;width:100%;text-align:center;position:relative}
+.modal-x{position:absolute;top:11px;right:13px;background:none;border:none;color:var(--gray);font-size:1.3rem;cursor:pointer}
+.modal-logo{font-family:"Noto Serif JP",serif;font-size:1.6rem;font-weight:900;margin-bottom:3px}.modal-logo span{color:var(--red)}
+.modal-sub{color:var(--gold);font-size:.8rem;font-weight:600;margin-bottom:11px}
+.modal-txt{color:rgba(248,245,239,.7);font-size:.84rem;line-height:1.65;margin-bottom:16px}
+.modal-stats{display:flex;justify-content:center;gap:20px;border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-bottom:10px}
+.modal-stat strong{display:block;font-family:"Noto Serif JP",serif;font-size:1.2rem;font-weight:900;color:var(--gold)}
+.modal-stat small{font-size:.63rem;color:var(--gray);text-transform:uppercase;letter-spacing:.07em}
+.modal-hours{color:var(--gold);font-size:.8rem;font-weight:600}
+/* HERO */
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px 24px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=1280&q=80") center/cover;opacity:.11}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(200,16,46,.18) 0%,transparent 65%)}
+.hero>*{position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(200,16,46,.15);border:1px solid rgba(200,16,46,.4);border-radius:50px;padding:6px 15px;font-size:.74rem;font-weight:600;color:var(--red);letter-spacing:.07em;text-transform:uppercase;margin-bottom:14px}
+.dot{width:6px;height:6px;background:var(--red);border-radius:50%;animation:blink 1.5s infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(2rem,8vw,4.8rem);font-weight:900;line-height:1.08;letter-spacing:-.5px;margin-bottom:12px}
+.hero h1 em{color:var(--red);font-style:normal}
+.hero-sub{font-size:.95rem;color:rgba(248,245,239,.6);margin-bottom:20px}
+.btn-red{background:var(--red);color:#fff;padding:13px 28px;border-radius:50px;font-weight:700;font-size:.9rem;border:none;cursor:pointer;box-shadow:0 7px 24px rgba(200,16,46,.4);transition:all .2s}
+/* spacer so floating button doesn't overlap hero buttons */
+.hero-btns { display:flex;gap:10px;justify-content:center;flex-wrap:wrap; }
+/* placeholder invisible button so layout doesn't shift */
+.btn-gold-outline{
+  background:transparent;border:2px solid var(--gold);color:var(--gold);
+  padding:13px 28px;border-radius:50px;font-weight:700;font-size:.9rem;
+  cursor:pointer;transition:all .2s;font-family:"DM Sans",sans-serif;
+}
+.btn-gold-outline:hover{background:rgba(212,168,67,.12);}
+.sushi-gold{color:var(--gold);font-style:italic;}
+/* CARROSSEL ESTILO POSTER */
+.car-section{padding:24px 0 28px;background:var(--bg-sushi)}
+.car-stage{position:relative}
+.car-stage::before,.car-stage::after{content:'';position:absolute;top:0;bottom:0;width:32px;z-index:10;pointer-events:none}
+.car-stage::before{left:0;background:linear-gradient(to right,var(--bg-sushi),transparent)}
+.car-stage::after{right:0;background:linear-gradient(to left,var(--bg-sushi),transparent)}
+.car-stage-cn{position:relative}
+.car-stage-cn::before,.car-stage-cn::after{content:'';position:absolute;top:0;bottom:0;width:32px;z-index:10;pointer-events:none}
+.car-stage-cn::before{left:0;background:linear-gradient(to right,var(--bg-chines),transparent)}
+.car-stage-cn::after{right:0;background:linear-gradient(to left,var(--bg-chines),transparent)}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.sec-head{text-align:center;margin-bottom:18px}
+.sec-tag{font-size:.68rem;font-weight:700;letter-spacing:.17em;color:var(--red);text-transform:uppercase;display:block;margin-bottom:5px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:900;letter-spacing:-.5px}
+.car-stage{position:relative;width:100%;height:220px;overflow:hidden;padding:0 16px;box-sizing:border-box}
+.car-stage::before,.car-stage::after{content:"";position:absolute;top:0;bottom:0;width:32px;z-index:10;pointer-events:none}
+.car-stage::before{left:0;background:linear-gradient(to right,var(--bg-sushi) 10%,transparent)}
+.car-stage::after{right:0;background:linear-gradient(to left,var(--bg-sushi) 10%,transparent)}
+.car-track{position:absolute;top:0;left:0;display:flex;align-items:center;height:100%;gap:0;will-change:transform;cursor:grab;user-select:none}
+.car-track:active{cursor:grabbing}
+.c-card{flex-shrink:0;position:relative;border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .4s cubic-bezier(.22,1,.36,1), opacity .4s ease, filter .4s ease, width .4s cubic-bezier(.22,1,.36,1);transform-origin:center center;}
+.c-card-img{position:absolute;inset:0}
+.c-card-img img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.c-card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.3) 45%,transparent 70%);pointer-events:none;border-radius:14px}
+.c-body .btn-add{pointer-events:all}
+.c-card-top{position:absolute;top:9px;right:9px;z-index:3;display:flex;align-items:center;gap:5px;transition:none !important;}
+.c-price-badge{background:rgba(0,0,0,.65);backdrop-filter:blur(4px);border:1px solid rgba(212,168,67,.5);border-radius:50px;padding:3px 9px;font-size:.72rem;font-weight:700;color:var(--gold);white-space:nowrap;}
+.c-body h4{font-family:"Noto Serif JP",serif;font-size:.8rem;font-weight:700;line-height:1.2;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.8);}
+.c-body .c-body p{display:none}
+.btn-add{background:var(--red);color:#fff;border:none;border-radius:50px;padding:5px 0;font-size:.68rem;font-weight:700;cursor:pointer;width:100%;margin-top:5px;font-family:"DM Sans",sans-serif;position:relative;z-index:3;}
+.m-card .btn-add{padding:5px 8px;white-space:nowrap;margin-top:0;flex-shrink:0;font-size:.62rem;display:inline-block;width:auto;}
+.m-card .btn-add.is-plus{padding:5px 9.6px;}
+.c-card .btn-add{margin-top:5px;opacity:0;transform:translateY(4px);transition:opacity .3s ease, transform .3s ease;}
+.c-card.is-active{border:2px solid var(--red);box-shadow:0 0 0 2px rgba(200,16,46,.25), 0 16px 48px rgba(0,0,0,.7);z-index:5;}
+.c-card.is-active .btn-add{opacity:1;transform:translateY(0);}
+.c-card.is-side{opacity:.55;filter:brightness(.65);}
+.c-card.is-far{opacity:.3;filter:brightness(.4);}
+.c-card:not(.is-active) .c-price-badge{opacity:.7;}
+/* BANNER PROMOS */
+.banner-section{padding:12px 0;background:var(--bg-sushi);overflow:hidden;position:relative}
+.banner-section::before,.banner-section::after{content:"";position:absolute;top:0;bottom:0;width:50px;z-index:2;pointer-events:none}
+.banner-section::before{left:0;background:linear-gradient(to right,var(--bg-sushi),transparent)}
+.banner-section::after{right:0;background:linear-gradient(to left,var(--bg-sushi),transparent)}
+.banner-wrap{overflow:hidden;width:100%}
+.banner-track{display:flex;gap:14px;animation:slideBan 28s linear infinite;width:max-content}
+@keyframes slideBan{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.promo-pill{flex-shrink:0;display:flex;align-items:center;gap:7px;background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:50px;padding:6px 14px;white-space:nowrap}
+.promo-pill .ico{font-size:.88rem}
+.promo-pill strong{font-size:.66rem;font-weight:700;color:var(--gold)}
+.promo-pill span{font-size:.62rem;color:rgba(248,245,239,.55)}
+/* CARDÁPIO */
+.menu-section{padding:32px 0 44px;background:var(--bg-sushi)}
+.cat-btns{display:flex;gap:5px;flex-wrap:wrap;padding:0 2px;justify-content:center}
+.cat-btns::-webkit-scrollbar{display:none}
+.cat-btn{padding:5px 12px;border-radius:50px;border:1px solid rgba(255,255,255,.15);background:transparent;color:rgba(248,245,239,.6);font-family:"DM Sans",sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .2s;white-space:nowrap}
+.cat-btn.on,.cat-btn:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.cat-wrap{background:rgba(186,15,43,.10);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:12px 12px 10px;margin-bottom:18px;overflow:hidden}
+.cat-wrap-cn{background:rgba(197,157,62,.10);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:12px 12px 10px;margin-bottom:18px;overflow:hidden}
+.cat-title{font-family:"Noto Serif JP",serif;font-size:1.5rem;font-weight:900;color:var(--white);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.12)}
+.m-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:11px;margin-bottom:4px;width:100%;box-sizing:border-box}
+.m-card{background:var(--card);border-radius:12px;border:1px solid rgba(255,255,255,.06);cursor:pointer;transition:transform .2s;display:flex;flex-direction:column;min-width:0}
+.m-card .m-img{border-radius:12px 12px 0 0;overflow:hidden}
+.m-body{padding:8px 10px 10px;display:flex;flex-direction:column;flex:1}
+.m-card:hover{transform:translateY(-2px)}
+.m-img{height:88px;overflow:hidden;position:relative}
+.m-img img{width:100%;height:100%;object-fit:cover;display:block}
+.m-badge{position:absolute;top:5px;left:5px;background:var(--red);color:#fff;font-size:.58rem;font-weight:700;padding:2px 7px;border-radius:50px;text-transform:uppercase}
+.m-body h3{font-family:"Noto Serif JP",serif;font-size:.82rem;font-weight:700;margin-bottom:2px;line-height:1.2}
+.m-body p{font-size:.67rem;color:var(--gray);line-height:1.32;margin-bottom:8px;flex:1}
+.m-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto;overflow:hidden}
+.m-price{font-family:"Noto Serif JP",serif;font-size:.9rem;font-weight:900;color:var(--gold);white-space:nowrap;flex-shrink:1;min-width:0}
+.cat-nav-btn:hover{background:rgba(200,16,46,.15);border-color:var(--red);color:var(--red)}
+/* BEBIDAS SEÇÃO */
+.bev-section{padding:28px 0 14px;background:var(--bg-sushi)}
+.bev-tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.bev-tab{padding:6px 14px;border-radius:50px;border:1px solid rgba(212,168,67,.3);background:transparent;color:rgba(212,168,67,.8);font-family:"DM Sans",sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .2s}
+.bev-tab.on,.bev-tab:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.bev-list{display:flex;flex-direction:column;gap:7px}
+.bev-row{background:var(--card);border-radius:10px;border:1px solid rgba(255,255,255,.06);display:flex;align-items:center;gap:10px;padding:10px 12px}
+.bev-ico{font-size:1.2rem;flex-shrink:0;width:52px;height:52px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bev-info{flex:1}
+.bev-info h4{font-size:.82rem;font-weight:700}
+.bev-info small{font-size:.67rem;color:var(--gray)}
+.bev-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.bev-price{font-weight:700;font-size:.8rem;color:var(--gold)}
+/* CONTADOR */
+.ctr{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.07);border:1px solid rgba(200,16,46,.35);border-radius:50px;padding:3px 7px;flex-shrink:0}
+.ctr button{background:none;border:none;color:var(--red);font-size:.9rem;line-height:1;width:16px;height:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:700}
+.ctr .qty{font-weight:700;font-size:.76rem;min-width:11px;text-align:center}
+/* AVALIAÇÕES */
+.social-section{padding:28px 0 22px;background:var(--bg-sushi)}
+.ticker-outer{overflow:hidden;position:relative;margin-top:14px;cursor:grab}
+.ticker-outer::before,.ticker-outer::after{content:"";position:absolute;top:0;bottom:0;width:50px;z-index:2;pointer-events:none}
+.ticker-outer::before{left:0;background:linear-gradient(to right,var(--bg-sushi),transparent)}
+.ticker-outer::after{right:0;background:linear-gradient(to left,var(--bg-sushi),transparent)}
+.ticker-track{display:flex;gap:12px;width:max-content}
+.r-card{background:var(--card);border-radius:10px;padding:7px 11px;border:1px solid rgba(255,255,255,.07);flex-shrink:0;width:175px}
+.r-stars{color:var(--gold);font-size:.65rem;letter-spacing:1px;margin-bottom:3px}
+.r-txt{font-size:.63rem;color:rgba(248,245,239,.75);line-height:1.3;margin-bottom:5px}
+.r-auth{display:flex;align-items:center;gap:5px}
+.r-av{width:20px;height:20px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.6rem;flex-shrink:0}
+.r-name{font-weight:600;font-size:.65rem}
+.r-loc{font-size:.57rem;color:var(--gray)}
+/* CART BAR */
+.cart-bar{position:fixed;bottom:0;left:0;right:0;z-index:200;padding:11px 16px;background:rgba(12,12,12,.97);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08);transform:translateY(100%);transition:transform .3s cubic-bezier(.4,0,.2,1)}
+.cart-bar.show{transform:translateY(0)}
+.cart-inner{max-width:500px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cart-info{flex:1;cursor:pointer}
+.cart-info small{font-size:.68rem;color:var(--gray);display:block}
+.cart-info strong{font-size:1.15rem;font-weight:700;color:var(--gold)}
+.btn-finish{background:var(--red);color:#fff;padding:10px 24px;border-radius:50px;font-weight:700;font-size:.9rem;border:none;cursor:pointer;white-space:nowrap}
+footer{background:var(--dark);padding:14px 16px 80px 16px;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+.f-logo{font-family:"Noto Serif JP",serif;font-size:1.3rem;font-weight:900}.f-logo span{color:var(--red)}
+.f-row-stats{display:flex;justify-content:center;gap:18px;margin:7px 0 4px;flex-wrap:wrap}
+.f-stat strong{display:block;font-family:"Noto Serif JP",serif;font-size:1rem;font-weight:900;color:var(--gold)}
+.f-stat small{font-size:.6rem;color:var(--gray);text-transform:uppercase;letter-spacing:.06em}
+.f-copy{font-size:.65rem;color:#444;margin-top:4px}
+/* PÁGINA DO ITEM */
+#pg-item{position:fixed;inset:0;z-index:500;background:var(--black);overflow-y:auto;padding-bottom:140px}
+#pg-item-cn{
+  position:fixed;inset:0;background:var(--bg-chines);z-index:900;
+  transform:translateY(100%);transition:transform .45s cubic-bezier(.16,1,.3,1);
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding-bottom:140px;
+}
+#pg-item-cn.open{ transform:translateY(0); }
+.item-hero{position:relative;height:240px;overflow:hidden}
+.item-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.item-hero-back{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.6);border:none;color:#fff;border-radius:50%;width:40px;height:40px;font-size:1.3rem;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);line-height:1}
+.item-body{padding:18px 16px 10px}
+.item-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:8px}
+.item-name{font-family:"Noto Serif JP",serif;font-size:1.4rem;font-weight:900;line-height:1.15;flex:1}
+.item-desc{font-size:.86rem;color:rgba(248,245,239,.62);line-height:1.65;margin-bottom:14px}
+.item-sec-lbl{font-size:.72rem;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.13em;margin:18px 0 10px}
+.extras9{display:grid;grid-template-columns:1fr 1fr;gap:7px;width:100%}
+.ex9{background:var(--card);border-radius:10px;border:1px solid rgba(255,255,255,.08);padding:7px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;overflow:hidden}
+.ex9.has{border-color:rgba(200,16,46,.5);background:rgba(200,16,46,.07)}
+.ex9-left{display:flex;align-items:center;gap:5px;flex:1;min-width:0;overflow:hidden}
+.ex9 .e-ico{font-size:1rem;flex-shrink:0}
+.ex9-info{min-width:0;overflow:hidden}
+.ex9-info h5{font-size:.65rem;font-weight:700;line-height:1.2;margin-bottom:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ex9-info small{font-size:.58rem;color:var(--gold)}
+.item-bev-wrap{padding:0 16px}
+.item-bev-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.item-bev-tab{padding:5px 13px;border-radius:50px;border:1px solid rgba(212,168,67,.3);background:transparent;color:rgba(212,168,67,.8);font-family:"DM Sans",sans-serif;font-size:.74rem;font-weight:500;cursor:pointer;transition:all .2s}
+.item-bev-tab.on,.item-bev-tab:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.item-bottom-bar{position:fixed;bottom:0;left:0;right:0;z-index:510;background:rgba(10,10,10,.97);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08);padding:10px 16px 22px;display:none}
+.item-bottom-inner{max-width:500px;margin:0 auto;display:flex;justify-content:center}
+.btn-add-cart{border:none;border-radius:50px;font-weight:700;font-size:.94rem;cursor:pointer;font-family:"DM Sans",sans-serif;padding:14px 20px;transition:background .3s ease,color .3s ease,width .45s cubic-bezier(.16,1,.3,1),box-shadow .3s ease;white-space:nowrap;text-align:center;}
+.btn-add-cart.inactive{background:#ffffff;color:#111;width:55%;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.btn-add-cart.active{background:var(--red);color:#fff;box-shadow:0 4px 16px rgba(200,16,46,.4);width:100%}
+#btnAddCartCN.inactive{background:#ffffff;color:#111;width:55%;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+#btnAddCartCN.active{background:var(--red);color:#fff;box-shadow:0 4px 16px rgba(200,16,46,.4);width:100%}
+#btnAddCartCN.update{background:var(--gold);color:#111;box-shadow:0 4px 16px rgba(212,168,67,.4);width:100%}
+.btn-add-cart.update{background:var(--gold);color:#111;box-shadow:0 4px 16px rgba(212,168,67,.4);width:100%}
+.item-info-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:16px;border:1px solid rgba(255,255,255,.07)}
+.item-info-left{flex:1;min-width:0}
+.item-info-name{font-family:"Noto Serif JP",serif;font-size:.95rem;font-weight:700;line-height:1.2;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item-info-price{font-family:"Noto Serif JP",serif;font-size:1.15rem;font-weight:900;color:var(--gold)}
+/* UPSELL */
+#pg-upsell{position:fixed;inset:0;z-index:500;background:var(--dark);overflow-y:auto;padding:24px 16px 110px}
+.upsell-head{text-align:center;padding-top:14px;margin-bottom:24px}
+.upsell-head h2{font-family:"Noto Serif JP",serif;font-size:1.6rem;font-weight:900;color:var(--gold);margin-bottom:6px}
+.upsell-head p{font-size:.85rem;color:var(--gray)}
+.upsell-bev-row{background:var(--card);border-radius:12px;border:1px solid rgba(255,255,255,.07);display:flex;align-items:center;gap:12px;padding:12px 14px}
+.upsell-fixed-btns{position:fixed;bottom:0;left:0;right:0;z-index:510;padding:12px 16px 18px;background:rgba(17,17,17,.97);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.08)}
+.upsell-fixed-inner{max-width:500px;margin:0 auto;display:flex;justify-content:center}
+.upsell-action-btn{border:none;border-radius:50px;font-weight:700;font-size:.94rem;cursor:pointer;font-family:"DM Sans",sans-serif;padding:14px 20px;transition:background .3s ease, color .3s ease, width .4s cubic-bezier(.22,1,.36,1), box-shadow .3s ease;white-space:nowrap;}
+.upsell-action-btn.inactive{background:#ffffff;color:#111;width:60%;}
+.upsell-action-btn.active{background:var(--red);color:#fff;box-shadow:0 4px 16px rgba(200,16,46,.4);width:100%;}
+/* CHECKOUT */
+#pg-checkout{position:fixed;inset:0;z-index:500;background:var(--black);overflow-y:auto;padding:22px 16px 100px}
+.co-head{text-align:center;margin-bottom:18px}
+.co-head h2{font-family:"Noto Serif JP",serif;font-size:clamp(1.4rem,4vw,2.2rem);font-weight:900}
+.co-head p{color:var(--gray);margin-top:4px;font-size:.83rem}
+.co-max{max-width:760px;margin:0 auto}
+.f-block{background:var(--card);border-radius:14px;padding:16px;border:1px solid rgba(255,255,255,.07);margin-bottom:14px}
+.f-block h3{font-family:"Noto Serif JP",serif;font-size:.9rem;font-weight:700;margin-bottom:12px;color:var(--gold)}
+.sum-items{max-height:200px;overflow-y:auto;margin-bottom:10px;padding-right:12px}
+.sum-row{display:flex;align-items:center;margin-bottom:6px;gap:4px}
+.sum-name{font-size:.77rem;flex:1;line-height:1.3;min-width:0}
+.sum-qty{display:inline-flex;align-items:center;gap:0;background:rgba(255,255,255,.07);border:1px solid rgba(200,16,46,.3);border-radius:50px;padding:0 3px;flex-shrink:0;height:20px;margin-left:auto}
+.sum-qty button{background:none;border:none;color:var(--red);font-size:.72rem;font-weight:700;line-height:20px;width:16px;height:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:"DM Sans",sans-serif;padding:0;flex-shrink:0}
+.sum-qty .sqn{font-weight:700;font-size:.66rem;min-width:13px;text-align:center;color:var(--white);line-height:20px}
+.sum-val{font-weight:700;font-size:.79rem;color:var(--gold);white-space:nowrap;width:62px;text-align:right;flex-shrink:0}
+.sum-divider{height:1px;background:rgba(255,255,255,.08);margin:10px 0}
+.sum-line{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.sum-line span{font-size:.78rem;color:var(--gray)}
+.sum-line strong{font-size:1.05rem;font-weight:900;color:var(--white)}
+.co-sugestoes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.co-sugestao-card{background:rgba(255,255,255,.05);border:1px solid rgba(212,168,67,.2);border-radius:10px;padding:6px;text-align:center;cursor:pointer;transition:all .2s;overflow:hidden;display:flex;flex-direction:column}
+.co-sugestao-card:hover{background:rgba(212,168,67,.1);border-color:var(--gold)}
+.co-sugestao-card .co-sugestao-card h5{font-size:.62rem;font-weight:700;margin-bottom:3px;line-height:1.2}
+.co-sugestao-card small{font-size:.62rem;color:var(--gold);display:block;margin-bottom:6px;font-weight:700;flex:1}
+.co-sugestao-card .btn-sug{background:var(--red);color:#fff;border:none;border-radius:50px;padding:5px 8px;font-size:.6rem;font-weight:700;cursor:pointer;width:100%;margin-top:auto}
+.del-opts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:10px}
+.del-opt{border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:6px 8px;cursor:pointer;text-align:center;transition:all .2s}
+.del-opt.on{border-color:var(--red);background:rgba(200,16,46,.1)}
+.del-opt span{display:block;font-weight:700;font-size:.78rem}
+.del-opt small{color:var(--gray);font-size:.64rem}
+.f-inputs{display:flex;flex-direction:column;gap:7px}
+.f-inputs input,.f-inputs textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:11px 13px;color:var(--white);font-family:"DM Sans",sans-serif;font-size:.86rem;outline:none;width:100%}
+.f-inputs input:focus,.f-inputs textarea:focus{border-color:var(--red)}
+.f-inputs input::placeholder,.f-inputs textarea::placeholder{color:rgba(255,255,255,.28)}
+.f-inputs textarea{resize:vertical;min-height:65px}
+.f-row2{display:grid;grid-template-columns:1fr 75px;gap:7px}
+.wpp-fixed{position:fixed;bottom:0;left:0;right:0;z-index:510;padding:10px 16px 14px;background:rgba(10,10,10,.97);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08)}
+.wpp-fixed-inner{max-width:760px;margin:0 auto;display:flex;justify-content:center}
+.btn-wpp{background:#25D366;color:#fff;padding:14px 40px;border-radius:50px;font-weight:700;font-size:.92rem;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;font-family:"DM Sans",sans-serif;box-shadow:0 4px 16px rgba(37,211,102,.3);transition:background .25s,color .25s,box-shadow .25s}
+.btn-wpp.wpp-disabled{background:#3a3a3a;color:rgba(255,255,255,.4);box-shadow:none;cursor:default}
+.back-btn{display:inline-flex;align-items:center;gap:5px;background:rgba(0,0,0,.55);border:none;color:#fff;border-radius:50px;padding:7px 14px;font-size:.8rem;cursor:pointer;font-family:"DM Sans",sans-serif;backdrop-filter:blur(4px);margin-bottom:16px}
+@media(max-width:540px){.m-grid{grid-template-columns:1fr 1fr}}
+
+/* Skeleton do carrossel */
+.car-skeleton{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding-bottom:8px;background:transparent;pointer-events:none;transition:opacity .3s ease}
+.car-skeleton.hidden{opacity:0}
+.skel-card{border-radius:14px;background:linear-gradient(90deg,rgba(255,255,255,.06) 25%,rgba(255,255,255,.12) 50%,rgba(255,255,255,.06) 75%);background-size:200% 100%;animation:skelShimmer 1.4s infinite}
+.skel-card.skel-side{width:22%;height:84%}
+.skel-card.skel-active{width:30%;height:100%}
+@keyframes skelShimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* Contador grande — só item principal na página do item */
+.ctr-big{padding:6px 12px;gap:8px}
+.ctr-big button{font-size:1.25rem;width:28px;height:28px}
+.ctr-big .qty{font-size:1.05rem;min-width:20px}
+
+/* ── MENU CHINÊS PAGE ──────────────────────────────────── */
+#pg-chines{
+  position:fixed;inset:0;background:var(--bg-chines);z-index:800;
+  transform:translateX(100%);transition:transform .4s cubic-bezier(.16,1,.3,1);
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:0 0 120px;
+}
+#pg-chines.open{ transform:translateX(0); }
+.cn-nav{position:sticky;top:0;left:0;right:0;z-index:100;padding:0 18px;height:54px;display:flex;align-items:center;justify-content:space-between;background:rgba(27,23,0,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,200,0,.15);}
+.cn-nav-sushi{color:var(--gold);}
+.sticky-cats-cn{background:rgba(27,23,0,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,200,0,.1);padding:7px 12px;position:sticky;top:54px;z-index:99;}
+.sticky-cats-cn-spacer{display:none;}
+.sticky-cats-cn .cat-btn.on,.sticky-cats-cn .cat-btn:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.cn-nav-sobre{background:var(--gold);color:#111;}
+.chines-hero::before{
+  content:"🐉";font-size:120px;position:absolute;
+  right:-20px;top:-10px;opacity:.06;line-height:1;pointer-events:none;
+}
+.chines-hero h2{font-family:"Noto Serif JP",serif;font-size:1.6rem;font-weight:900;color:#FFD700;margin-bottom:6px}
+.chines-hero p{font-size:.82rem;color:rgba(255,255,255,.55);max-width:280px;margin:0 auto}
+.chines-cats{display:flex;gap:5px;flex-wrap:wrap;padding:0 2px}
+.chines-cats::-webkit-scrollbar{display:none}
+.chines-cat-btn:hover{background:rgba(212,168,67,.12);border-color:var(--gold);color:var(--gold);}
+.chines-cat-btn.on{background:#FFD700;color:#111;border-color:#FFD700}
+.chines-cat-title{
+  font-family:"Noto Serif JP",serif;font-size:1.5rem;font-weight:900;
+  color:#fff;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.chines-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;
+}
+/* Botão adicionar AMARELO no menu chinês */
+.btn-add-cn{
+  background:#FFD700;color:#111;border:none;
+  padding:5px 8px;border-radius:50px;
+  font-size:.62rem;font-weight:700;cursor:pointer;
+  font-family:"DM Sans",sans-serif;white-space:nowrap;
+  transition:background .2s;flex-shrink:0;display:inline-block;width:auto;
+}
+.btn-add-cn.is-plus{padding:5px 9.6px;}
+.btn-add-cn:hover{background:#e6c200}
+</style>
+</head>
+<body>
+<div id="ls" style="position:fixed;inset:0;background:#0A0A0A;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+  <style>
+    .ll{font-family:'Noto Serif JP',serif;font-size:1.5rem;font-weight:900;color:#F8F5EF}
+    .ll em{color:#C8102E;font-style:normal}
+    .ld{display:flex;gap:7px}
+    .ld span{width:7px;height:7px;border-radius:50%;background:#C8102E;animation:dp 1.2s ease-in-out infinite}
+    .ld span:nth-child(2){animation-delay:.2s}.ld span:nth-child(3){animation-delay:.4s}
+    @keyframes dp{0%,80%,100%{transform:scale(.6);opacity:.4}40%{transform:scale(1);opacity:1}}
+    .ls-anim{position:relative;width:120px;height:120px;display:flex;align-items:center;justify-content:center;animation:lsbob 2s ease-in-out infinite}
+    @keyframes lsbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .ls-bowl{width:90px;height:54px;background:linear-gradient(160deg,#2a2a2a,#1a1a1a);border-radius:0 0 45px 45px;border:2px solid #3a3a3a;position:relative;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+    .ls-rice{position:absolute;top:0;left:0;right:0;height:28px;background:linear-gradient(to bottom,#f0ede0,#e8e4d0);border-radius:0 0 40px 40px}
+    .ls-piece{position:absolute;top:2px;width:20px;height:12px;border-radius:4px;animation:lspiece 2s ease-in-out infinite}
+    .ls-p1{left:8px;background:linear-gradient(135deg,#C8102E,#a00d25);animation-delay:0s}
+    .ls-p2{left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#ff8c42,#e06020);animation-delay:.3s}
+    .ls-p3{right:8px;background:linear-gradient(135deg,#C8102E,#a00d25);animation-delay:.6s}
+    @keyframes lspiece{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    .ls-p2{transform:translateX(-50%)}
+    .ls-shadow{width:70px;height:10px;background:radial-gradient(ellipse,rgba(255,255,255,.08),transparent);border-radius:50%;margin-top:6px;animation:lsshadow 2s ease-in-out infinite}
+    @keyframes lsshadow{0%,100%{transform:scaleX(1);opacity:.6}50%{transform:scaleX(.7);opacity:.3}}
+  </style>
+  <div class="ls-anim">
+    <div class="ls-bowl">
+      <div class="ls-rice"></div>
+      <div class="ls-piece ls-p1"></div>
+      <div class="ls-piece ls-p2"></div>
+      <div class="ls-piece ls-p3"></div>
+    </div>
+    <div class="ls-shadow"></div>
+  </div>
+
+  <div class="ll">Jua<em>Sushi</em></div>
+  <div class="ld"><span></span><span></span><span></span></div>
+</div>
+<script>setTimeout(function(){var e=document.getElementById('ls');e.style.transition='opacity .5s';e.style.opacity='0';setTimeout(function(){e.style.display='none'},500)},2000);</script>
+
+
+<nav>
+  <div class="nav-logo">Jua<span>Sushi</span></div>
+  <button class="nav-btn" onclick="document.getElementById('modal-sobre').classList.add('open')">Sobre</button>
+</nav>
+
+<!-- MODAL SOBRE -->
+<div class="overlay" id="modal-sobre" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="modal">
+    <button class="modal-x" onclick="document.getElementById('modal-sobre').classList.remove('open')">X</button>
+    <div class="modal-logo">Jua<span>Sushi</span></div>
+    <div class="modal-sub">Delivery de sushi artesanal em Juazeiro &ndash; BA</div>
+    <p class="modal-txt">Somos apaixonados por sushi de verdade. Cada pe&ccedil;a &eacute; preparada com ingredientes frescos e muito cuidado.</p>
+    <div class="modal-stats">
+      <div class="modal-stat"><strong>+1.200</strong><small>Pedidos</small></div>
+      <div class="modal-stat"><strong>4.9</strong><small>Avalia&ccedil;&atilde;o</small></div>
+      <div class="modal-stat"><strong>45 min</strong><small>Entrega</small></div>
+    </div>
+    <p class="modal-hours">Ter&ndash;Dom: 18h &agrave;s 23h</p>
+  </div>
+</div>
+
+
+<!-- ══ PÁGINA PRINCIPAL ══════════════════════════════════ -->
+<div id="pg-main">
+
+<section class="hero">
+  <div class="hero-badge"><div class="dot"></div>Delivery em Juazeiro &ndash; BA</div>
+  <h1>O <em class="sushi-gold">sushi</em><br>mais <em>amado</em><br>de Juazeiro BA</h1>
+  <p class="hero-sub">A noite pede algo especial!</p>
+  <div class="hero-btns">
+    <button class="btn-red" onclick="document.getElementById('sec-menu').scrollIntoView({behavior:'smooth'})">Menu Japon&#234;s</button>
+    <button class="btn-gold-outline" id="chinesPlaceholder" onclick="openChines()">Menu Chin&#234;s</button>
+  </div>
+</section>
+
+<!-- CARROSSEL -->
+<section class="car-section" id="mais-pedidos">
+  <div class="container">
+    <div class="sec-head"><span class="sec-tag">Favoritos dos clientes</span><h2>Os Mais Pedidos</h2></div>
+    <div class="car-stage" id="carStage">
+      <div class="car-skeleton" id="carSkeleton"><div class="skel-card skel-side"></div><div class="skel-card skel-active"></div><div class="skel-card skel-side"></div></div>
+      <div class="car-track" id="carTr">
+        <div class="c-card" data-id="c2" data-price="89" data-name="Combinado 30 pecas" data-desc="Nigiri, hossomaki e uramaki. O classico da casa com 30 pecas variadas e selecionadas a dedo pelo nosso chef." data-img="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=640&q=80" data-sub="Nigiri · Uramaki · Hossomaki">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 89</div></div>
+        </div>
+        <div class="c-card" data-id="t1" data-price="28" data-name="Temaki Salmao" data-desc="Cone de nori crocante recheado com salmao fresco, cream cheese e cebolinha." data-img="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=640&q=80" data-sub="Salmao · Cream Cheese · Nori">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 28</div></div>
+        </div>
+        <div class="c-card" data-id="h1" data-price="34" data-name="Hot Roll Camarao" data-desc="8 pecas de hot roll crocante recheadas com camarao temperado e cream cheese." data-img="https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80" data-sub="8 pecas · Crocante · Frito">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 34</div></div>
+        </div>
+        <div class="c-card" data-id="s2" data-price="52" data-name="Sashimi Premium 15 fat." data-desc="15 fatias finas de salmao, atum e peixe branco. Servido com shoyu artesanal e wasabi." data-img="https://images.unsplash.com/photo-1534482421-64566f976cfa?w=640&q=80" data-sub="15 fatias · Salmao · Atum">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 52</div></div>
+        </div>
+        <div class="c-card" data-id="t3" data-price="32" data-name="Temaki Atum Picante" data-desc="8 pecas de uramaki com salmao, abacate e cobertura de tempura crocante." data-img="https://images.unsplash.com/photo-1617196034096-2186592926b4?w=640&q=80" data-sub="Salmao · Abacate · Tempura">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1617196034096-2186592926b4?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 32</div></div>
+        </div>
+        <div class="c-card" data-id="c3" data-price="155" data-name="Combinado Familia 60pcs" data-desc="60 pecas do melhor da casa. Inclui nigiri, uramaki, hossomaki e hot roll variados." data-img="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=640&q=80" data-sub="60 pecas · Para toda familia">
+          <div class="c-card-img"><img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=640&q=80" alt="" draggable="false"></div>
+          <div class="c-card-top"><div class="c-price-badge">R$ 155</div></div>
+        </div>
+      </div>
+      <div id="carTextOverlay" style="position:absolute;inset:0;pointer-events:none;z-index:8;overflow:hidden"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER PROMOÇÕES -->
+<section class="banner-section">
+  <div class="banner-wrap">
+    <div class="banner-track" id="bannerTrack"></div>
+  </div>
+</section>
+
+</div>
+<div id="sticky-cats-anchor"></div>
+<div class="sticky-cats" id="stickyCats">
+  <div class="cat-btns">
+    <button class="cat-btn" data-cat="combinado">Combinados</button>
+    <button class="cat-btn" data-cat="temaki">Temaki</button>
+    <button class="cat-btn" data-cat="hot">Hot Roll</button>
+    <button class="cat-btn" data-cat="sashimi">Sashimi</button>
+    <button class="cat-btn" data-cat="bebida">Bebidas</button>
+    <button class="cat-btn" style="border-color:rgba(212,168,67,.4);color:var(--gold);" onclick="openChines()">Menu Chinês</button>
+  </div>
+</div>
+<div class="sticky-cats-spacer" id="stickyCatsSpacer"></div>
+<!-- CARDÁPIO -->
+<section class="menu-section" id="sec-menu">
+  <div class="container">
+    <div class="sec-head"><span class="sec-tag">Card&aacute;pio</span><h2>Escolha o seu</h2></div>
+    <div id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- BEBIDAS INLINE -->
+<section class="bev-section" id="bev-section">
+  <div class="container">
+    <div class="sec-head"><span class="sec-tag">Para acompanhar</span><h2>Bebidas</h2></div>
+    <div class="bev-tabs" id="bevTabs"></div>
+    <div class="bev-list" id="bevList"></div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="social-section">
+  <div class="container">
+    <div class="sec-head"><span class="sec-tag">O que dizem nossos clientes</span><h2>Avalia&ccedil;&otilde;es</h2></div>
+    <div class="ticker-outer" id="tickerOuter"><div class="ticker-track" id="tickerTrack"></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Jua<span>Sushi</span></div>
+  <div class="f-row-stats">
+    <div class="f-stat"><strong>+1.200</strong><small>Pedidos</small></div>
+    <div class="f-stat"><strong>4.9</strong><small>Avalia&ccedil;&atilde;o</small></div>
+    <div class="f-stat"><strong>45 min</strong><small>Entrega</small></div>
+  </div>
+  <p style="color:var(--gray);font-size:.74rem;margin-top:5px">Delivery de sushi artesanal em Juazeiro &ndash; BA</p>
+  <p class="f-copy">&copy; 2025 JuaSushi.</p>
+</footer>
+</div><!-- /pg-main -->
+
+<!-- CART BAR -->
+<div class="cart-bar" id="cartBar">
+  <div class="cart-inner">
+    <div class="cart-info" id="cartInfo"><small id="cartLabel">0 itens</small><strong id="cartTotal">R$ 0,00</strong></div>
+    <button class="btn-finish" id="btnFinish">Finalizar pedido</button>
+  </div>
+</div>
+
+<!-- MODAL RESUMO DO PEDIDO -->
+<div class="overlay" id="modal-resumo" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="modal" style="max-width:400px;text-align:left">
+    <button class="modal-x" onclick="document.getElementById('modal-resumo').classList.remove('open')">X</button>
+    <div class="modal-logo" style="text-align:center;margin-bottom:15px">Resumo do Pedido</div>
+    <div id="resumoConteudo" style="max-height:300px;overflow-y:auto;margin-bottom:15px"></div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);padding-top:10px;display:flex;justify-content:space-between;align-items:center">
+      <span style="color:var(--gray);font-size:.85rem">Total</span>
+      <strong id="resumoTotal" style="color:var(--gold);font-size:1.2rem">R$ 0,00</strong>
+    </div>
+    <!-- Botões rápidos contextuais -->
+    <div id="resumoQuickBtns" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:14px;"></div>
+    <div style="display:flex;justify-content:center;margin-top:12px;">
+      <button class="btn-red" style="padding:13px 40px;border-radius:50px;" onclick="document.getElementById('modal-resumo').classList.remove('open');doGoCheckout()">Ir para Checkout</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PÁGINA DO ITEM ════════════════════════════════════ -->
+<div id="pg-item" style="display:none">
+  <div class="item-hero">
+    <img id="itemImg" src="" alt="">
+    <button class="item-hero-back" id="btnItemBack">&#8592;</button>
+  </div>
+  <div class="item-body">
+    <div class="item-top">
+      <div id="itemName" class="item-name"></div>
+    </div>
+    <p id="itemDesc" class="item-desc"></p>
+    <div class="item-info-row" id="itemInfoRow">
+      <div class="item-info-left">
+        <div class="item-info-name" id="itemInfoName"></div>
+        <div class="item-info-price" id="itemInfoPrice"></div>
+      </div>
+      <div id="itemMainCtr"></div>
+    </div>
+    <div class="item-sec-lbl">Extras</div>
+    <div class="extras9" id="extras9Grid"></div>
+    <div class="item-sec-lbl" style="margin-top:22px">Bebidas</div>
+  </div>
+  <div class="item-bev-wrap">
+    <div class="item-bev-tabs" id="itemBevTabs"></div>
+    <div id="itemBevList" class="bev-list"></div>
+  </div>
+</div>
+
+<div class="item-bottom-bar" id="itemBottomBar" style="display:none">
+  <div class="item-bottom-inner">
+    <button class="btn-add-cart inactive" id="btnAddCart">Voltar ao menu</button>
+  </div>
+</div>
+
+<!-- ══ UPSELL BEBIDA ════════════════════════ -->
+<div id="pg-upsell" style="display:none">
+  <div class="upsell-head">
+    <h2>Faltou algo para beber? &#127867;</h2>
+  </div>
+  <div class="bev-tabs" id="upsellBevTabs" style="margin-bottom:14px"></div>
+  <div class="bev-list" id="upsellBevList"></div>
+</div>
+
+<div class="upsell-fixed-btns" id="upsellFixedBtns" style="display:none">
+  <div class="upsell-fixed-inner">
+    <button class="upsell-action-btn inactive" id="btnUpsellAction">Continuar sem bebida</button>
+  </div>
+</div>
+
+<!-- ══ CHECKOUT ══════════════════════════════════════════ -->
+<div id="pg-checkout" style="display:none">
+    <div class="co-head" style="margin-bottom:12px">
+      <div style="display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 10px">
+        <button class="back-btn" id="btnBackMain" style="background:var(--red);color:#fff;font-weight:700;font-size:.57rem;padding:7px 10px;border-radius:50px;line-height:1.2;text-align:center;width:53px;height:44px;display:inline-flex;align-items:center;justify-content:center;">Menu<br>Japonês</button>
+        <h2 style="font-family:'Noto Serif JP',serif;font-size:clamp(1.4rem,4vw,2.2rem);font-weight:900;margin:0;white-space:nowrap;">Finalizar Pedido</h2>
+        <button class="back-btn" id="btnBackChines" onclick="doGoChinesFromCheckout()" style="background:transparent;border:1.5px solid var(--gold);color:var(--gold);font-weight:700;font-size:.57rem;padding:7px 10px;border-radius:50px;line-height:1.2;text-align:center;width:53px;height:44px;display:inline-flex;align-items:center;justify-content:center;">Menu<br>Chinês</button>
+      </div>
+
+    </div>
+    <div class="co-max">
+      <div class="f-block">
+        <h3>Resumo do pedido</h3>
+        <div class="sum-items" id="sumItems"></div>
+        <div class="sum-divider"></div>
+        <div class="sum-line"><span>Subtotal</span><strong id="sumSub">R$ 0,00</strong></div>
+        <div class="sum-line" id="freteRow"><span>Frete</span><strong id="sumFrete" style="color:var(--gray);font-size:.85rem">R$ 5,00</strong></div>
+        <div style="height:1px;background:rgba(255,255,255,.08);margin:8px 0 6px"></div>
+        <div class="sum-line"><span style="font-weight:700;color:var(--white)">Total</span><strong id="sumTotal" style="font-size:1.25rem;color:var(--gold)">R$ 0,00</strong></div>
+      </div>
+      <div class="f-block">
+        <div id="extrasSection"><h3 id="sugestoesTitle">Quer adicionar?</h3>
+        <div class="co-sugestoes-grid" id="coSugestoesGrid"></div></div>
+      </div>
+      <div class="f-block">
+        <h3>Forma de entrega</h3>
+        <div class="del-opts">
+          <div class="del-opt on" id="opt-d" onclick="selDel('d')"><span>🛵 Entrega</span><small>+R$ 5,00 frete</small></div>
+          <div class="del-opt" id="opt-m" onclick="selDel('m')"><span>🍽️ Comer Aqui</span><small>Na mesa</small></div>
+          <div class="del-opt" id="opt-r" onclick="selDel('r')"><span>🏃 Retirada</span><small>Sem frete</small></div>
+        </div>
+        <div id="mesaForm" style="display:none;margin-top:8px">
+          <input type="number" id="f-mesa" placeholder="Nº da mesa" min="1" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:var(--dark);color:#fff;font-size:.95rem;font-family:'DM Sans',sans-serif;outline:none;">
+        </div>
+      </div>
+      <div class="f-block" id="addrForm">
+        <h3>Seus dados</h3>
+        <div class="f-inputs">
+          <input type="text" id="f-nome" placeholder="Nome completo">
+          <input type="text" id="f-bairro" placeholder="Bairro">
+          <div class="f-row2"><input type="text" id="f-rua" placeholder="Rua / Avenida"><input type="text" id="f-num" placeholder="No"></div>
+          <textarea id="f-obs" placeholder="Observacao (opcional)"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wpp-fixed" id="wppFixed" style="display:none">
+  <div class="wpp-fixed-inner">
+    <button class="btn-wpp wpp-disabled" id="btnWpp">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+      <span class="wpp-lbl">Preencha os dados</span>
+    </button>
+  </div>
+</div>
+
+<script>
+
+
+// ── DADOS ─────────────────────────────────────────────────
+var MENU = [
+  {id:"c1",  cat:"combinado", name:"Combinado 20 pecas",      desc:"Niguiri, hossomaki e california. Entrada perfeita para conhecer o nosso cardapio.",    price:59,  badge:"Popular", img:"https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=640&q=80"},
+  {id:"c2",  cat:"combinado", name:"Combinado 30 pecas",      desc:"Nigiri, hossomaki e uramaki. O classico equilibrado e saboroso da casa.",               price:89,  badge:"",        img:"https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=640&q=80"},
+  {id:"c3",  cat:"combinado", name:"Combinado Familia 60pcs", desc:"Para dividir. Variedade total: nigiri, uramaki, hossomaki e hot roll.",                  price:155, badge:"Familia", img:"https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=640&q=80"},
+  {id:"t1",  cat:"temaki",    name:"Temaki Salmao",           desc:"Cone crocante com salmao fresco, cream cheese e cebolinha.",                             price:28,  badge:"",        img:"https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=640&q=80"},
+  {id:"t2",  cat:"temaki",    name:"Temaki Camarao",          desc:"Camarao temperado, cream cheese e pepino japones no cone de nori.",                      price:30,  badge:"",        img:"https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80"},
+  {id:"t3",  cat:"temaki",    name:"Temaki Atum Picante",     desc:"Atum fresco com pimenta e sriracha. Para quem curte um toque apimentado.",               price:32,  badge:"Picante", img:"https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80"},
+  {id:"h1",  cat:"hot",       name:"Hot Roll Camarao",        desc:"8 pecas empanadas e fritas com camarao e cream cheese. Crocante por fora.",              price:34,  badge:"",        img:"https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80"},
+  {id:"h2",  cat:"hot",       name:"Hot Roll Salmao",         desc:"8 pecas crocantes com salmao defumado e cream cheese.",                                  price:32,  badge:"",        img:"https://images.unsplash.com/photo-1562802378-063ec186a863?w=640&q=80"},
+  {id:"s1",  cat:"sashimi",   name:"Sashimi Salmao 10 fat.",  desc:"10 fatias finas de salmao fresco com shoyu artesanal e wasabi.",                         price:38,  badge:"Fresh",   img:"https://images.unsplash.com/photo-1534482421-64566f976cfa?w=640&q=80"},
+  {id:"s2",  cat:"sashimi",   name:"Sashimi Premium 15 fat.", desc:"15 fatias premium de salmao, atum e peixe branco. O melhor do mar.",                     price:52,  badge:"Premium", img:"https://images.unsplash.com/photo-1534482421-64566f976cfa?w=640&q=80"}
+];
+
+var BEBIDAS = [
+  {cat:"Lata", id_cat:"lata", ico:"🥤", items:[
+    {id:"b1", name:"Coca-Cola Lata",      desc:"350ml", price:8,  img:"https://static.vecteezy.com/system/resources/thumbnails/036/573/453/small_2x/a-can-of-coca-cola-drink-isolated-free-png.png"},
+    {id:"b2", name:"Pepsi Lata",          desc:"350ml", price:8,  img:"https://static.vecteezy.com/system/resources/previews/052/610/767/non_2x/can-of-pepsi-isolated-on-transparent-background-free-png.png"},
+    {id:"b3", name:"Guaraná Lata",        desc:"350ml", price:7,  img:"https://toppng.com/uploads/preview/refrigerante-guarana-antarctica-lata-350ml-guarana-antarctica-lata-11563037511dkqvbbxqwi.png"},
+    {id:"b11",name:"Sprite Lata",         desc:"350ml", price:7,  img:"https://assets.stickpng.com/thumbs/580b57fcd9996e24bc43c1ed.png"},
+    {id:"b12",name:"Fanta Laranja Lata",  desc:"350ml", price:7,  img:"https://assets.stickpng.com/images/580b57fbd9996e24bc43c10f.png"}
+  ]},
+  {cat:"1 Litro", id_cat:"1l", ico:"🧴", items:[
+    {id:"b4", name:"Coca-Cola 1L",  desc:"Pet 1L", price:12, img:"https://img.cdndsgni.com/preview/10001675.jpg"},
+    {id:"b5", name:"Pepsi 1L",      desc:"Pet 1L", price:12, img:"https://images.tcdn.com.br/img/img_prod/1082210/refrigerante_pepsi_cola_pet_1_l_cx_321_1_63a5d03d476fece0813746ad3a735138.png"},
+    {id:"b13",name:"Guaraná 1L",    desc:"Pet 1L", price:10, img:"https://i.pinimg.com/736x/1f/1d/b1/1f1db17073e530542a16a95f47e8ce25.jpg"}
+  ]},
+  {cat:"2 Litros", id_cat:"2l", ico:"🍾", items:[
+    {id:"b6", name:"Coca-Cola 2L",      desc:"Pet 2L", price:16, img:"https://www.citypng.com/public/uploads/preview/hd-2l-coca-cola-plastic-bottle-png-704081694866174o6avqi4hzg.png"},
+    {id:"b7", name:"Pepsi 2L",          desc:"Pet 2L", price:15, img:"https://img.cdndsgni.com/preview/10001712.jpg"},
+    {id:"b14",name:"Guaraná 2L",        desc:"Pet 2L", price:14, img:"https://i.pinimg.com/474x/33/d2/11/33d2119e8f0dfeebdd4ebce61d319608.jpg"},
+    {id:"b15",name:"Sprite 2L",         desc:"Pet 2L", price:14, img:"https://andinacocacola.vtexassets.com/arquivos/ids/158750/Sprite-Original-2L-Pet_110551_COCA.jpg.jpg?v=638774911947370000"},
+    {id:"b16",name:"Fanta Laranja 2L",  desc:"Pet 2L", price:14, img:"https://www.nicepng.com/png/detail/254-2543179_fanta-2-litres-fanta-orange-2-liter.png"}
+  ]},
+  {cat:"Sucos", id_cat:"suco", ico:"🥤", items:[
+    {id:"b8", name:"Suco Maracujá", desc:"Natural 500ml", price:12, img:""},
+    {id:"b9", name:"Suco Laranja",  desc:"Natural 500ml", price:12, img:""},
+    {id:"b10",name:"Água Mineral",  desc:"500ml",         price:5,  img:""}
+  ]}
+];
+
+var EXTRAS9 = [
+  {id:"ex-a",name:"Shoyu",       grams:"50ml", price:3, ico:"&#127981;"},
+  {id:"ex-b",name:"Wasabi",      grams:"10g",  price:4, ico:"&#129367;"},
+  {id:"ex-c",name:"Gengibre",    grams:"20g",  price:3, ico:"&#127807;"},
+  {id:"ex-d",name:"Tare",        grams:"50ml", price:4, ico:"&#127995;"},
+  {id:"ex-e",name:"Maionese Jp", grams:"30g",  price:4, ico:"&#129372;"},
+  {id:"ex-f",name:"Shichimi",    grams:"5g",   price:3, ico:"&#127798;"},
+  {id:"ex-g",name:"Pepino",      grams:"50g",  price:2, ico:"&#129364;"},
+  {id:"ex-h",name:"Cebolinha",   grams:"10g",  price:2, ico:"&#127807;"},
+  {id:"ex-i",name:"Arroz Jp",    grams:"150g", price:6, ico:"&#127834;"}
+];
+
+var SUGESTOES_CHECKOUT = [
+  {id:"sug-1", name:"Shoyu Extra", desc:"50ml", price:3, ico:"&#127981;"},
+  {id:"sug-2", name:"Wasabi Extra", desc:"10g", price:4, ico:"&#129367;"},
+  {id:"sug-3", name:"Gengibre", desc:"20g", price:3, ico:"&#127807;"}
+];
+
+var PROMOS = [
+  {ico:"&#127381;",title:"Combo Dia: 20% OFF",    sub:"Toda terca no combinado 20 pecas"},
+  {ico:"&#127867;",title:"Bebida Gratis",          sub:"Pedido acima de R$ 80"},
+  {ico:"&#128241;",title:"Frete Gratis",           sub:"No primeiro pedido pelo site"},
+  {ico:"&#127881;",title:"Aniversariante 10% OFF", sub:"No mes do seu aniversario"},
+  {ico:"&#9200;",  title:"Entrega Rapida",         sub:"Garantia de 45 minutos"},
+  {ico:"&#127381;",title:"Fidelidade",             sub:"A cada 10 pedidos, 1 gratis"}
+];
+
+var CAT_LABELS = {combinado:"Combinado",temaki:"Temaki",hot:"Hot Roll",sashimi:"Sashimi",bebida:"Bebidas"};
+var CAT_ORDER  = ["combinado","temaki","hot","sashimi","bebida"];
+
+var NAME_MAP = {};
+MENU.forEach(function(m){ NAME_MAP[m.id] = m.name; });
+BEBIDAS.forEach(function(b){ b.items.forEach(function(i){ NAME_MAP[i.id] = i.name; }); });
+EXTRAS9.forEach(function(e){ NAME_MAP[e.id] = e.name; });
+SUGESTOES_CHECKOUT.forEach(function(s){ NAME_MAP[s.id] = s.name; });
+
+// ── CARRINHO ──────────────────────────────────────────────
+var cart = {};
+function fmt(v){ return "R$ " + v.toFixed(2).replace(".",","); }
+
+function cartAdd(id, price, delta, nameOverride){
+  var cur = cart[id] ? cart[id].qty : 0;
+  var nxt = Math.max(0, cur + delta);
+  if(nxt > 0) cart[id] = {qty:nxt, price:price, name: nameOverride || NAME_MAP[id] || id};
+  else delete cart[id];
+  return nxt;
+}
+
+function updateBar(){
+  var keys = Object.keys(cart), qty = 0, total = 0;
+  for(var i = 0; i < keys.length; i++){
+    qty   += cart[keys[i]].qty;
+    total += cart[keys[i]].qty * cart[keys[i]].price;
+  }
+  document.getElementById("cartLabel").textContent = qty + (qty === 1 ? " item" : " itens");
+  document.getElementById("cartTotal").textContent = fmt(total);
+  document.getElementById("cartBar").classList.toggle("show", qty > 0);
+  if(typeof refreshUpsellBtn === "function") refreshUpsellBtn();
+  if(typeof refreshBtnAddLabels === "function") refreshBtnAddLabels();
+}
+
+// ── CARROSSEL POSTER ──────────────────────────────────────
+(function(){
+  var stage   = document.getElementById("carStage");
+  var track   = document.getElementById("carTr");
+  var overlay = document.getElementById("carTextOverlay");
+  var cards   = Array.prototype.slice.call(track.querySelectorAll(".c-card"));
+  var N       = cards.length;
+  var activeIdx = 0;
+  var ACTIVE_W, ACTIVE_H, SIDE_W, SIDE_H, FAR_W, FAR_H, GAP;
+
+  var textPanels = [];
+  for(var ti = 0; ti < N; ti++){
+    var card0 = cards[ti];
+    var name0 = card0.getAttribute("data-name") || "";
+    var sub0  = card0.getAttribute("data-sub")  || "";
+    var id0   = card0.getAttribute("data-id")   || "";
+    var pr0   = card0.getAttribute("data-price")|| "";
+    var desc0 = card0.getAttribute("data-desc") || "";
+    var img0  = card0.getAttribute("data-img")  || "";
+
+    var panel = document.createElement("div");
+    panel.style.cssText = "position:absolute;bottom:0;left:0;padding:10px 11px 12px;display:flex;flex-direction:column;gap:2px;pointer-events:none;z-index:8;transform-origin:bottom left;";
+    var h4 = document.createElement("h4");
+    h4.style.cssText = "font-family:'Noto Serif JP',serif;font-size:.8rem;font-weight:700;line-height:1.2;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.9);margin:0;";
+    h4.textContent = name0;
+    var sub = document.createElement("div");
+    sub.style.cssText = "font-size:.62rem;color:rgba(255,255,255,.65);";
+    sub.textContent = sub0;
+    var btn = document.createElement("button");
+    btn.className = "btn-add overlay-btn";
+    btn.textContent = "Adicionar";
+    btn.style.cssText = "pointer-events:all;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s;margin-top:5px;";
+    btn.setAttribute("data-id",   id0);
+    btn.setAttribute("data-price",pr0);
+    btn.setAttribute("data-name", name0);
+    btn.setAttribute("data-desc", desc0);
+    btn.setAttribute("data-img",  img0);
+    panel.appendChild(h4); panel.appendChild(sub); panel.appendChild(btn);
+    overlay.appendChild(panel);
+    textPanels.push({el:panel, h4:h4, sub:sub, btn:btn});
+  }
+
+  function calcSizes(){
+    ACTIVE_H = stage.offsetHeight;
+    ACTIVE_W = Math.round(ACTIVE_H * 0.62);
+    SIDE_H   = Math.round(ACTIVE_H * 0.84);
+    SIDE_W   = Math.round(SIDE_H   * 0.62);
+    FAR_H    = Math.round(ACTIVE_H * 0.68);
+    FAR_W    = Math.round(FAR_H    * 0.62);
+    GAP      = Math.round(stage.offsetWidth * 0.032);
+  }
+
+  function computePositions(){
+    var stageW = stage.offsetWidth;
+    var cx = stageW / 2;
+    var positions = [];
+    for(var i = 0; i < N; i++){
+      var dist = i - activeIdx;
+      while(dist > N/2)  dist -= N;
+      while(dist < -N/2) dist += N;
+      var w, h;
+      if(dist===0)            { w=ACTIVE_W; h=ACTIVE_H; }
+      else if(Math.abs(dist)===1){ w=SIDE_W; h=SIDE_H; }
+      else                      { w=FAR_W;  h=FAR_H;  }
+      positions.push({i:i, dist:dist, w:w, h:h, x:0});
+    }
+    positions.sort(function(a,b){ return a.dist - b.dist; });
+    var activeX = cx - ACTIVE_W/2;
+    for(var j = positions.length-1; j >= 0; j--){
+      if(positions[j].dist===0) positions[j].x = activeX;
+      else if(positions[j].dist<0){
+        var nxt = positions[j+1];
+        positions[j].x = (nxt ? nxt.x : activeX) - positions[j].w - GAP;
+      }
+    }
+    for(var k = 0; k < positions.length; k++){
+      if(positions[k].dist>0){
+        var prv = positions[k-1];
+        positions[k].x = prv.x + prv.w + GAP;
+      }
+    }
+    return positions;
+  }
+
+  function syncTextToCards(){
+    var stageRect = stage.getBoundingClientRect();
+    for(var i = 0; i < N; i++){
+      var card = cards[i];
+      var tp   = textPanels[i];
+      var rect = card.getBoundingClientRect();
+      var relLeft   = rect.left - stageRect.left;
+      var relBottom = stageRect.bottom - rect.bottom;
+      var scale = rect.width / ACTIVE_W;
+      if(scale > 1) scale = 1;
+      tp.el.style.left      = relLeft + "px";
+      tp.el.style.bottom    = relBottom + "px";
+      tp.el.style.width     = ACTIVE_W + "px";
+      tp.el.style.transform = "scale(" + scale + ")";
+      var isActive = card.classList.contains("is-active");
+      var isSide   = card.classList.contains("is-side");
+      tp.el.style.opacity = isActive ? "1" : (isSide ? "0.55" : "0.3");
+      tp.btn.style.opacity       = isActive ? "1" : "0";
+      tp.btn.style.transform     = isActive ? "translateY(0)" : "translateY(4px)";
+      tp.btn.style.pointerEvents = isActive ? "all" : "none";
+    }
+    requestAnimationFrame(syncTextToCards);
+  }
+
+  function applyLayout(animated){
+    calcSizes();
+    var skel=document.getElementById("carSkeleton");
+    if(skel&&!skel.classList.contains("hidden")) skel.classList.add("hidden");
+    var positions = computePositions();
+    for(var m = 0; m < positions.length; m++){
+      var p  = positions[m];
+      var el = cards[p.i];
+      el.style.position   = "absolute";
+      el.style.width      = p.w + "px";
+      el.style.height     = p.h + "px";
+      el.style.top        = (ACTIVE_H - p.h) + "px";
+      el.style.left       = p.x + "px";
+      el.style.transition = animated
+        ? "left .6s cubic-bezier(.16,1,.3,1),width .6s cubic-bezier(.16,1,.3,1),height .6s cubic-bezier(.16,1,.3,1),top .6s cubic-bezier(.16,1,.3,1),opacity .5s ease,filter .5s ease"
+        : "none";
+      el.style.zIndex = p.dist===0 ? 5 : (Math.abs(p.dist)===1 ? 3 : 1);
+      el.classList.remove("is-active","is-side","is-far");
+      if(p.dist===0)               el.classList.add("is-active");
+      else if(Math.abs(p.dist)===1) el.classList.add("is-side");
+      else                          el.classList.add("is-far");
+    }
+  }
+
+  function goTo(idx, animated){
+    activeIdx = ((idx % N) + N) % N;
+    applyLayout(animated !== false);
+  }
+
+  syncTextToCards();
+  window.goTo = goTo;
+  window.getCarActiveIdx = function(){ return activeIdx; }; // expõe para showPage
+
+  var dragStartX=0, dragging=false, dragMoved=false;
+  var autoRunning=true;
+  setInterval(function(){ if(!autoRunning||dragging) return; goTo(activeIdx+1,true); }, 2800);
+
+  function getClientX(e){ return e.touches ? e.touches[0].clientX : e.clientX; }
+  stage.addEventListener("mousedown",  function(e){ if(e.target.tagName==="BUTTON") return; dragging=true; dragMoved=false; dragStartX=getClientX(e); autoRunning=false; e.preventDefault(); });
+  stage.addEventListener("touchstart", function(e){ dragging=true; dragMoved=false; dragStartX=getClientX(e); autoRunning=false; },{passive:true});
+  document.addEventListener("mousemove", function(e){ if(!dragging) return; dragMoved=Math.abs(getClientX(e)-dragStartX)>6; });
+  stage.addEventListener("touchmove",    function(e){ if(!dragging) return; dragMoved=Math.abs(getClientX(e)-dragStartX)>6; },{passive:true});
+  document.addEventListener("mouseup",  function(e){ if(!dragging) return; var dx=getClientX(e)-dragStartX; dragging=false; if(Math.abs(dx)>40) goTo(activeIdx+(dx<0?1:-1),true); setTimeout(function(){ autoRunning=true; },1000); });
+  document.addEventListener("touchend", function(e){ if(!dragging) return; var dx=(e.changedTouches?e.changedTouches[0].clientX:dragStartX)-dragStartX; dragging=false; if(Math.abs(dx)>40) goTo(activeIdx+(dx<0?1:-1),true); setTimeout(function(){ autoRunning=true; },1000); });
+  for(var ci=0; ci<cards.length; ci++){
+    (function(idx){ cards[idx].addEventListener("click", function(e){ if(dragMoved) return; if(idx!==activeIdx){ goTo(idx,true); e.stopPropagation(); } }); })(ci);
+  }
+  window.addEventListener("resize", function(){ calcSizes(); applyLayout(false); });
+  calcSizes(); goTo(0,false);
+  window.addEventListener("load", function(){ calcSizes(); goTo(0,false); });
+})();
+
+// ── BANNER ────────────────────────────────────────────────
+(function(){
+  var tr = document.getElementById("bannerTrack");
+  var all = PROMOS.concat(PROMOS);
+  for(var i=0; i<all.length; i++){
+    var p=all[i]; var div=document.createElement("div"); div.className="promo-pill";
+    div.innerHTML="<span class='ico'>"+p.ico+"</span><strong>"+p.title+"</strong><span>"+p.sub+"</span>";
+    tr.appendChild(div);
+  }
+})();
+
+// ── MENU GRID ─────────────────────────────────────────────
+var curCat = "all";
+function renderMenu(){
+  var grid = document.getElementById("menuGrid");
+  while(grid.firstChild) grid.removeChild(grid.firstChild);
+  var cats = curCat==="all" ? CAT_ORDER.filter(function(c){ return c!=="bebida"; }) : [curCat];
+  for(var c=0; c<cats.length; c++){
+    var cat=cats[c]; if(cat==="bebida") continue;
+    var items=MENU.filter(function(m){ return m.cat===cat; });
+    if(!items.length) continue;
+
+    var catWrap=document.createElement("div"); catWrap.className="cat-wrap"; catWrap.id="sec-"+cat;
+
+    var tl=document.createElement("div"); tl.className="cat-title"; tl.textContent=CAT_LABELS[cat]; catWrap.appendChild(tl);
+    var g=document.createElement("div"); g.className="m-grid";
+    for(var k=0; k<items.length; k++){
+      var m=items[k]; var card=document.createElement("div"); card.className="m-card";
+      card.dataset.id=m.id; card.dataset.price=m.price; card.dataset.name=m.name; card.dataset.desc=m.desc; card.dataset.img=m.img;
+      var iw=document.createElement("div"); iw.className="m-img";
+      var img=document.createElement("img"); img.src=m.img; img.alt=""; img.loading="lazy"; iw.appendChild(img);
+      if(m.badge){ var bdg=document.createElement("div"); bdg.className="m-badge"; bdg.textContent=m.badge; iw.appendChild(bdg); }
+      card.appendChild(iw);
+      var body=document.createElement("div"); body.className="m-body";
+      var h3=document.createElement("h3"); h3.textContent=m.name; body.appendChild(h3);
+      var p2=document.createElement("p"); p2.textContent=m.desc; body.appendChild(p2);
+      var foot=document.createElement("div"); foot.className="m-foot";
+      var pr=document.createElement("div"); pr.className="m-price"; pr.textContent=fmt(m.price); foot.appendChild(pr);
+      var ba=document.createElement("button"); ba.className="btn-add"; ba.textContent="Adicionar";
+      ba.dataset.id=m.id; ba.dataset.price=m.price; ba.dataset.name=m.name; ba.dataset.desc=m.desc; ba.dataset.img=m.img;
+      (function(mi){
+        ba.addEventListener("click",function(e){
+          e.stopPropagation();
+          openItem(mi.id,mi.price,mi.name,mi.desc,mi.img);
+        });
+        card.addEventListener("click",function(e){
+          if(e.target.closest&&e.target.closest(".ctr")) return;
+          openItem(mi.id,mi.price,mi.name,mi.desc,mi.img);
+        });
+      })(m);
+      foot.appendChild(ba); body.appendChild(foot); card.appendChild(body); g.appendChild(card);
+    }
+    catWrap.appendChild(g);
+
+
+    grid.appendChild(catWrap);
+  }
+}
+var scrollingToCat=false,scrollingToCatTimer=null,scrollingToCatCN=false,scrollingToCatCNTimer=null;
+function scrollToCat(cat){
+  var bar=document.getElementById("stickyCats");
+  var offset = 54 + (bar ? bar.offsetHeight : 44) + 4;
+  document.querySelectorAll("#stickyCats .cat-btn[data-cat]").forEach(function(btn){
+    btn.classList.toggle("on", btn.getAttribute("data-cat") === cat);
+  });
+  scrollingToCat = true;
+  clearTimeout(scrollingToCatTimer);
+  var lockSpy = function(){
+    clearTimeout(scrollingToCatTimer);
+    scrollingToCatTimer = setTimeout(function(){
+      window.removeEventListener("scroll", lockSpy);
+      scrollingToCat = false;
+    }, 150);
+  };
+  window.addEventListener("scroll", lockSpy, {passive:true});
+  scrollingToCatTimer = setTimeout(function(){
+    window.removeEventListener("scroll", lockSpy);
+    scrollingToCat = false;
+  }, 1500);
+  if(cat==="bebida"){
+    var el=document.getElementById("bev-section");
+    if(el){ var top=el.getBoundingClientRect().top+window.scrollY-offset; window.scrollTo({top:top,behavior:"smooth"}); }
+    return;
+  }
+  var el=document.getElementById("sec-"+cat);
+  if(el){ var top=el.getBoundingClientRect().top+window.scrollY-offset; window.scrollTo({top:top,behavior:"smooth"}); }
+}
+renderMenu();
+document.querySelectorAll(".cat-btn[data-cat]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    scrollToCat(btn.getAttribute("data-cat"));
+  });
+});
+
+// ── BEBIDAS ───────────────────────────────────────────────
+var curBev="lata";
+function renderBevTabs(){
+  var tabs=document.getElementById("bevTabs"); while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  for(var i=0; i<BEBIDAS.length; i++){
+    var b=document.createElement("button"); b.className="bev-tab"+(BEBIDAS[i].id_cat===curBev?" on":""); b.textContent=BEBIDAS[i].cat;
+    (function(cat){ b.addEventListener("click",function(){ curBev=cat; renderBevTabs(); renderBevList(); }); })(BEBIDAS[i].id_cat);
+    tabs.appendChild(b);
+  }
+}
+function renderBevList(){
+  var list=document.getElementById("bevList"); while(list.firstChild) list.removeChild(list.firstChild);
+  var grupo=null; for(var i=0; i<BEBIDAS.length; i++) if(BEBIDAS[i].id_cat===curBev){ grupo=BEBIDAS[i]; break; }
+  if(!grupo) return;
+  for(var j=0; j<grupo.items.length; j++) list.appendChild(mkBevRow(grupo.items[j],grupo.ico,true));
+}
+renderBevTabs(); renderBevList();
+
+function mkBevRow(m,ico,updateUpsell){
+  var row=document.createElement("div"); row.className="bev-row";
+  var ie=document.createElement("div"); ie.className="bev-ico";
+  if(m.img){
+    var imgEl=document.createElement("img");
+    imgEl.src=m.img; imgEl.alt=m.name;
+    imgEl.style.cssText="width:48px;height:48px;object-fit:contain;display:block;";
+    ie.appendChild(imgEl);
+  } else {
+    ie.innerHTML=ico;
+  }
+  var inf=document.createElement("div"); inf.className="bev-info";
+  var h4=document.createElement("h4"); h4.textContent=m.name; inf.appendChild(h4);
+  var sm=document.createElement("small"); sm.textContent=m.desc; inf.appendChild(sm);
+  var rt=document.createElement("div"); rt.className="bev-right";
+  var pr=document.createElement("div"); pr.className="bev-price"; pr.textContent=fmt(m.price);
+  var ctr=mkCtr(m.id,m.price,updateUpsell);
+  rt.appendChild(pr); rt.appendChild(ctr); row.appendChild(ie); row.appendChild(inf); row.appendChild(rt);
+  return row;
+}
+
+function mkCtr(id,price,fireUpsell,big){
+  var qty=cart[id]?cart[id].qty:0;
+  var wrap=document.createElement("div"); wrap.className="ctr"+(big?" ctr-big":"");
+  var bm=document.createElement("button"); bm.className="cminus"; bm.textContent="-";
+  bm.setAttribute("data-id",id); bm.setAttribute("data-price",String(price));
+  if(fireUpsell) bm.setAttribute("data-upsell","1");
+  var sp=document.createElement("span"); sp.className="qty"; sp.setAttribute("data-id",id); sp.textContent=String(qty);
+  var bp=document.createElement("button"); bp.className="cplus"; bp.textContent="+";
+  bp.setAttribute("data-id",id); bp.setAttribute("data-price",String(price));
+  if(fireUpsell) bp.setAttribute("data-upsell","1");
+  wrap.appendChild(bm); wrap.appendChild(sp); wrap.appendChild(bp);
+  return wrap;
+}
+
+function refreshBtnAddLabels(){
+  document.querySelectorAll(".btn-add,.overlay-btn,.btn-add-cn").forEach(function(btn){
+    var id=btn.getAttribute("data-id"); if(!id) return;
+    var qty=cart[id]?cart[id].qty:0;
+    btn.textContent=qty>0?"+1":"Adicionar";
+    btn.classList.toggle("is-plus", qty>0);
+  });
+}
+// ── Fly-to-cart animation ───────────────────────────────────
+function flyToCart(fromEl, destEl){
+  var fromR = fromEl.getBoundingClientRect();
+  var toR   = destEl.getBoundingClientRect();
+
+  var dot = document.createElement('div');
+  dot.style.cssText = [
+    'position:fixed',
+    'z-index:9999',
+    'width:48px',
+    'height:48px',
+    'border-radius:50%',
+    'overflow:hidden',
+    'border:2px solid var(--gold)',
+    'box-shadow:0 0 12px rgba(212,168,67,.6)',
+    'pointer-events:none',
+    'left:'+(fromR.left+fromR.width/2-24)+'px',
+    'top:'+(fromR.top+fromR.height/2-24)+'px',
+    'transition:none',
+    'will-change:transform,opacity'
+  ].join(';');
+
+  var img = (fromEl.tagName === 'IMG') ? fromEl : fromEl.querySelector('img');
+  if(img){
+    var clone = document.createElement('img');
+    clone.src = img.src;
+    clone.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block';
+    dot.appendChild(clone);
+  } else {
+    dot.style.background = 'var(--gold)';
+  }
+
+  document.body.appendChild(dot);
+
+  var tx = (toR.left + toR.width/2) - (fromR.left + fromR.width/2);
+  var ty = (toR.top  + toR.height/2) - (fromR.top  + fromR.height/2);
+
+  var startTime = null;
+  var duration  = 520;
+
+  function ease(t){ return t<.5 ? 2*t*t : -1+(4-2*t)*t; } // ease-in-out
+
+  function step(ts){
+    if(!startTime) startTime = ts;
+    var t = Math.min((ts - startTime) / duration, 1);
+    var e = ease(t);
+
+    var arc = -Math.abs(tx) * 0.45;
+    var cx  = tx * 0.5;
+    var cy  = ty * 0.5 + arc;
+
+    var bx = 2*(1-t)*t*cx + t*t*tx;
+    var by = 2*(1-t)*t*cy + t*t*ty;
+
+    var scale = 1 - e * 0.55; // encolhe ao chegar
+    var opacity = t < 0.85 ? 1 : 1 - (t-0.85)/0.15;
+
+    dot.style.transform = 'translate('+bx+'px,'+by+'px) scale('+scale+')';
+    dot.style.opacity   = opacity;
+
+    if(t < 1){
+      requestAnimationFrame(step);
+    } else {
+      dot.remove();
+      destEl.style.transition = 'transform .12s cubic-bezier(.16,1,.3,1)';
+      destEl.style.transform  = 'scale(1.06)';
+      setTimeout(function(){ destEl.style.transform='scale(1)'; }, 140);
+    }
+  }
+  requestAnimationFrame(step);
+}
+// ─────────────────────────────────────────────────────────────
+
+
+document.addEventListener("click",function(e){
+  var el=e.target;
+  if(el.tagName==="BUTTON"&&(el.classList.contains("cminus")||el.classList.contains("cplus"))){
+    var id=el.getAttribute("data-id"); var price=parseFloat(el.getAttribute("data-price"));
+    if(!id||isNaN(price)) return;
+    var delta=el.classList.contains("cminus")?-1:1;
+    var parentCard=el.closest?el.closest("[data-name]"):null;
+    var nameHint=parentCard?parentCard.getAttribute("data-name"):null;
+    var nxt=cartAdd(id,price,delta,nameHint);
+    document.querySelectorAll(".qty[data-id='"+id+"']").forEach(function(s){ s.textContent=String(nxt); });
+    updateBar();
+    var ex9card=document.getElementById("ex9-"+id);
+    if(ex9card) ex9card.className="ex9"+(nxt>0?" has":"");
+
+    // ── Animação fly-to-cart ─────────────────────────
+    if(delta > 0){
+      var imgEl=null;
+      var card=el.closest?el.closest(".m-card,.bev-row,.ex9,.upsell-bev-row"):null;
+      if(card) imgEl=card.querySelector("img");
+      if(!imgEl){ var pgItem=document.getElementById("pg-item"); if(pgItem&&pgItem.style.display!=="none") imgEl=document.getElementById("itemImg"); }
+      if(!imgEl){ var pgICN=document.getElementById("pg-item-cn"); if(pgICN&&pgICN.classList.contains("open")) imgEl=document.getElementById("itemImgCN"); }
+      var destEl=null;
+      var btnAC=document.getElementById("btnAddCart");
+      var btnACCN=document.getElementById("btnAddCartCN");
+      var cBar=document.getElementById("cartBar");
+      if(btnACCN){ var pgICN2=document.getElementById("pg-item-cn"); if(pgICN2&&pgICN2.classList.contains("open")) destEl=btnACCN; }
+      if(!destEl&&btnAC){ var pgIt=document.getElementById("pg-item"); if(pgIt&&pgIt.style.display!=="none") destEl=btnAC; }
+      if(!destEl&&cBar&&cBar.classList.contains("show")) destEl=cBar;
+      if(!destEl) destEl=cBar;
+      if(destEl) flyToCart(imgEl||el, destEl);
+    }
+    // ──────────────────────────────────────────────────
+    refreshItemQtyPrice();
+    if(typeof refreshAddBtnCN==="function") refreshAddBtnCN();
+    if(typeof refreshUpsellBtnCN==="function"){
+      var pgUCN=document.getElementById("pg-upsell-cn");
+      if(pgUCN&&pgUCN.style.display!=="none") refreshUpsellBtnCN();
+    }
+    e.stopPropagation(); return;
+  }
+  // ── Delegação CN: botões da pg-item-cn e pg-upsell-cn ────
+  if(el.id==="btnItemBackCN"){
+    closeItemCN(); e.stopPropagation(); return;
+  }
+  if(el.id==="btnAddCartCN"){
+    if(!currentItemCN) return;
+    var btnCN=document.getElementById("btnAddCartCN");
+    if(btnCN.classList.contains("inactive")){ closeItemCN(); e.stopPropagation(); return; }
+    qtyEntradaCN=cart[currentItemCN.id]?cart[currentItemCN.id].qty:0;
+    extrasEntradaCN={};
+    for(var eiCN=0;eiCN<EXTRAS_CN.length;eiCN++) extrasEntradaCN[EXTRAS_CN[eiCN].id]=cart[EXTRAS_CN[eiCN].id]?cart[EXTRAS_CN[eiCN].id].qty:0;
+    for(var giCN=0;giCN<BEBIDAS_CN.length;giCN++) for(var jiCN=0;jiCN<BEBIDAS_CN[giCN].items.length;jiCN++){ var bidCN=BEBIDAS_CN[giCN].items[jiCN].id; extrasEntradaCN[bidCN]=cart[bidCN]?cart[bidCN].qty:0; }
+    updateBar();
+    closeItemCN(); e.stopPropagation(); return;
+  }
+  if(el.id==="btnUpsellSkipCN"){ updateBar(); showPageCN(null); var pgCh=document.getElementById("pg-chines"); if(pgCh) pgCh.classList.remove("open"); document.body.style.overflow=""; document.getElementById("cartBar").style.zIndex=""; doGoCheckout(); e.stopPropagation(); return; }
+  var addBtn=el.classList&&el.classList.contains("btn-add")?el:(el.closest?el.closest(".btn-add"):null);
+  if(addBtn){
+    var ds=addBtn.dataset;
+    var card2=addBtn.closest?addBtn.closest("[data-id]"):null;
+    openItem(ds.id||(card2&&card2.dataset.id),ds.price||(card2&&card2.dataset.price),ds.name||(card2&&card2.dataset.name),ds.desc||(card2&&card2.dataset.desc),ds.img||(card2&&card2.dataset.img));
+    e.stopPropagation(); return;
+  }
+  var card=el.closest?el.closest(".m-card, .c-card"):null;
+  if(card&&!(el.classList&&el.classList.contains("btn-add"))&&!(el.classList&&el.classList.contains("btn-add-cn"))&&!el.closest(".ctr")){
+    var inChines=el.closest?el.closest("#pg-chines"):null;
+    if(inChines) openItemCN(card.dataset.id,card.dataset.price,card.dataset.name,card.dataset.desc,card.dataset.img);
+    else openItem(card.dataset.id,card.dataset.price,card.dataset.name,card.dataset.desc,card.dataset.img);
+  }
+});
+
+// ── PÁGINA DO ITEM ────────────────────────────────────────
+var currentItem=null, savedScrollY=0, curItemBevCat="lata", qtyEntrada=0, extrasEntrada=0;
+function openItem(id,price,name,desc,img){
+  savedScrollY=window.scrollY; currentItem={id:id,price:parseFloat(price),name:name,desc:desc,img:img};
+  qtyEntrada=cart[id]?cart[id].qty:0;
+  extrasEntrada={};
+  for(var _ei=0;_ei<EXTRAS9.length;_ei++) extrasEntrada[EXTRAS9[_ei].id]=cart[EXTRAS9[_ei].id]?cart[EXTRAS9[_ei].id].qty:0;
+  for(var _gi=0;_gi<BEBIDAS.length;_gi++) for(var _ji=0;_ji<BEBIDAS[_gi].items.length;_ji++){ var _bid=BEBIDAS[_gi].items[_ji].id; extrasEntrada[_bid]=cart[_bid]?cart[_bid].qty:0; }
+  document.getElementById("itemImg").src=img;
+  document.getElementById("itemName").textContent=name;
+  document.getElementById("itemDesc").textContent=desc;
+  document.getElementById("itemInfoName").textContent=name;
+  document.getElementById("itemInfoPrice").textContent=fmt(parseFloat(price));
+  var ctr=document.getElementById("itemMainCtr"); while(ctr.firstChild) ctr.removeChild(ctr.firstChild);
+  ctr.appendChild(mkCtr(id,parseFloat(price),false,true));
+  refreshItemQtyPrice(); buildItemExtras(); curItemBevCat="lata"; buildItemBevTabs(); buildItemBevList(); refreshAddBtn();
+  showPage("pg-item");
+}
+function refreshItemQtyPrice(){ if(!currentItem) return; refreshAddBtn(); }
+function refreshAddBtn(){
+  var btn=document.getElementById("btnAddCart"); if(!btn||!currentItem) return;
+  var qtyP=cart[currentItem.id]?cart[currentItem.id].qty:0;
+  var temExtras=false;
+  for(var i=0; i<EXTRAS9.length; i++) if(cart[EXTRAS9[i].id]&&cart[EXTRAS9[i].id].qty>0){ temExtras=true; break; }
+  if(!temExtras) for(var gi=0; gi<BEBIDAS.length; gi++) for(var ji=0; ji<BEBIDAS[gi].items.length; ji++) if(cart[BEBIDAS[gi].items[ji].id]&&cart[BEBIDAS[gi].items[ji].id].qty>0){ temExtras=true; break; }
+  var extraTotal=0;
+  for(var k in cart) for(var ei=0; ei<EXTRAS9.length; ei++) if(EXTRAS9[ei].id===k) extraTotal+=cart[k].qty*cart[k].price;
+  for(var gii=0; gii<BEBIDAS.length; gii++) for(var jii=0; jii<BEBIDAS[gii].items.length; jii++){ var bid2=BEBIDAS[gii].items[jii].id; if(cart[bid2]) extraTotal+=cart[bid2].qty*cart[bid2].price; }
+  var totalBtn=qtyP*currentItem.price+extraTotal;
+  var extrasAtual=0; // para o totalBtn
+  for(var _cei=0;_cei<EXTRAS9.length;_cei++) if(cart[EXTRAS9[_cei].id]) extrasAtual+=cart[EXTRAS9[_cei].id].qty;
+  for(var _cgi=0;_cgi<BEBIDAS.length;_cgi++) for(var _cji=0;_cji<BEBIDAS[_cgi].items.length;_cji++){ var _cbid=BEBIDAS[_cgi].items[_cji].id; if(cart[_cbid]) extrasAtual+=cart[_cbid].qty; }
+  var houveAlteracao=(qtyP!==qtyEntrada)||(function(){
+    for(var _ci=0;_ci<EXTRAS9.length;_ci++){ var _eid=EXTRAS9[_ci].id; if((cart[_eid]?cart[_eid].qty:0)!==(extrasEntrada[_eid]||0)) return true; }
+    for(var _bg=0;_bg<BEBIDAS.length;_bg++) for(var _bj=0;_bj<BEBIDAS[_bg].items.length;_bj++){ var _bid2=BEBIDAS[_bg].items[_bj].id; if((cart[_bid2]?cart[_bid2].qty:0)!==(extrasEntrada[_bid2]||0)) return true; }
+    return false;
+  })();
+  var itemJaExistia=qtyEntrada>0||(function(){ for(var _k in extrasEntrada) if(extrasEntrada[_k]>0) return true; return false; })();
+  var adicionouNovo=(qtyP>qtyEntrada)||(function(){
+    for(var _ai=0;_ai<EXTRAS9.length;_ai++){ var _aeid=EXTRAS9[_ai].id; if((cart[_aeid]?cart[_aeid].qty:0)>(extrasEntrada[_aeid]||0)) return true; }
+    for(var _ag=0;_ag<BEBIDAS.length;_ag++) for(var _aj=0;_aj<BEBIDAS[_ag].items.length;_aj++){ var _abid=BEBIDAS[_ag].items[_aj].id; if((cart[_abid]?cart[_abid].qty:0)>(extrasEntrada[_abid]||0)) return true; }
+    return false;
+  })();
+  if(houveAlteracao&&itemJaExistia){
+    btn.className="btn-add-cart update"; btn.textContent="Atualizar pedido  •  "+fmt(totalBtn);
+  } else if(adicionouNovo){
+    btn.className="btn-add-cart active"; btn.textContent="Adicionar ao pedido  •  "+fmt(totalBtn);
+  } else {
+    btn.className="btn-add-cart inactive"; btn.textContent="Voltar ao menu";
+  }
+}
+function buildItemExtras(){
+  var g=document.getElementById("extras9Grid"); while(g.firstChild) g.removeChild(g.firstChild);
+  for(var i=0; i<EXTRAS9.length; i++){
+    var ex=EXTRAS9[i]; var div=document.createElement("div"); div.className="ex9"+(cart[ex.id]&&cart[ex.id].qty>0?" has":""); div.id="ex9-"+ex.id;
+    var left=document.createElement("div"); left.className="ex9-left";
+    var ico=document.createElement("span"); ico.className="e-ico"; ico.innerHTML=ex.ico;
+    var inf=document.createElement("div"); inf.className="ex9-info";
+    var h5=document.createElement("h5"); h5.textContent=ex.name; inf.appendChild(h5);
+    var sm=document.createElement("small"); sm.textContent=ex.grams+" +"+fmt(ex.price); inf.appendChild(sm);
+    left.appendChild(ico); left.appendChild(inf); div.appendChild(left); div.appendChild(mkCtr(ex.id,ex.price,false)); g.appendChild(div);
+  }
+}
+function buildItemBevTabs(){
+  var tabs=document.getElementById("itemBevTabs"); while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  for(var i=0; i<BEBIDAS.length; i++){
+    var b=document.createElement("button"); b.className="item-bev-tab"+(BEBIDAS[i].id_cat===curItemBevCat?" on":""); b.textContent=BEBIDAS[i].cat;
+    (function(cat){ b.addEventListener("click",function(){ curItemBevCat=cat; buildItemBevTabs(); buildItemBevList(); }); })(BEBIDAS[i].id_cat);
+    tabs.appendChild(b);
+  }
+}
+function buildItemBevList(){
+  var list=document.getElementById("itemBevList"); while(list.firstChild) list.removeChild(list.firstChild);
+  var grupo=null; for(var i=0; i<BEBIDAS.length; i++) if(BEBIDAS[i].id_cat===curItemBevCat){ grupo=BEBIDAS[i]; break; }
+  if(!grupo) return;
+  for(var j=0; j<grupo.items.length; j++) list.appendChild(mkBevRow(grupo.items[j],grupo.ico,true));
+}
+document.getElementById("btnAddCart").addEventListener("click",function(){
+  if(!currentItem) return;
+  var btn=document.getElementById("btnAddCart");
+  if(btn.classList.contains("inactive")||(!btn.classList.contains("active")&&!btn.classList.contains("update"))){
+    showPage("pg-main"); requestAnimationFrame(function(){ window.scrollTo(0,savedScrollY); }); return;
+  }
+  var qty=cart[currentItem.id]?cart[currentItem.id].qty:0;
+  var temExtras=false;
+  for(var i=0; i<EXTRAS9.length; i++) if(cart[EXTRAS9[i].id]&&cart[EXTRAS9[i].id].qty>0){ temExtras=true; break; }
+  if(!temExtras) for(var gi=0; gi<BEBIDAS.length; gi++) for(var ji=0; ji<BEBIDAS[gi].items.length; ji++) if(cart[BEBIDAS[gi].items[ji].id]&&cart[BEBIDAS[gi].items[ji].id].qty>0){ temExtras=true; break; }
+  qtyEntrada=cart[currentItem.id]?cart[currentItem.id].qty:0;
+  extrasEntrada={};
+  for(var _fi=0;_fi<EXTRAS9.length;_fi++) extrasEntrada[EXTRAS9[_fi].id]=cart[EXTRAS9[_fi].id]?cart[EXTRAS9[_fi].id].qty:0;
+  for(var _fgi=0;_fgi<BEBIDAS.length;_fgi++) for(var _fji=0;_fji<BEBIDAS[_fgi].items.length;_fji++){ var _fbid=BEBIDAS[_fgi].items[_fji].id; extrasEntrada[_fbid]=cart[_fbid]?cart[_fbid].qty:0; }
+  updateBar(); showPage("pg-main"); requestAnimationFrame(function(){ window.scrollTo(0,savedScrollY); });
+});
+document.getElementById("btnItemBack").addEventListener("click",function(){ showPage("pg-main"); requestAnimationFrame(function(){ window.scrollTo(0,savedScrollY); }); });
+
+// ── UPSELL ────────────────────────────────────────────────
+var curUpsellBevCat="lata";
+function openUpsell(){
+  var pgCh=document.getElementById("pg-chines"); if(pgCh) pgCh.classList.remove("open");
+  document.body.style.overflow="";
+  document.getElementById("cartBar").style.zIndex="";
+  curUpsellBevCat="lata"; buildUpsellBevTabs(); buildUpsellBevList(); refreshUpsellBtn(); showPage("pg-upsell");
+}
+function buildUpsellBevTabs(){
+  var tabs=document.getElementById("upsellBevTabs"); if(!tabs) return; while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  for(var i=0; i<BEBIDAS.length; i++){
+    var b=document.createElement("button"); b.className="bev-tab"+(BEBIDAS[i].id_cat===curUpsellBevCat?" on":""); b.textContent=BEBIDAS[i].cat;
+    (function(cat){ b.addEventListener("click",function(){ curUpsellBevCat=cat; buildUpsellBevTabs(); buildUpsellBevList(); }); })(BEBIDAS[i].id_cat);
+    tabs.appendChild(b);
+  }
+}
+function buildUpsellBevList(){
+  var list=document.getElementById("upsellBevList"); while(list.firstChild) list.removeChild(list.firstChild);
+  var grupo=null; for(var i=0; i<BEBIDAS.length; i++) if(BEBIDAS[i].id_cat===curUpsellBevCat){ grupo=BEBIDAS[i]; break; }
+  if(!grupo) return;
+  for(var ji=0; ji<grupo.items.length; ji++) list.appendChild(mkBevRow(grupo.items[ji],grupo.ico,false));
+  refreshUpsellBtn();
+}
+document.getElementById("btnUpsellAction").addEventListener("click",function(){ doGoCheckout(); });
+function refreshUpsellBtn(){
+  var btn=document.getElementById("btnUpsellAction"); if(!btn) return;
+  var hasBev=false;
+  for(var gi=0; gi<BEBIDAS.length; gi++) for(var ji=0; ji<BEBIDAS[gi].items.length; ji++) if(cart[BEBIDAS[gi].items[ji].id]&&cart[BEBIDAS[gi].items[ji].id].qty>0){ hasBev=true; break; }
+  if(hasBev){
+    btn.className="upsell-action-btn active";
+    var bevTotal=0;
+    for(var _gi=0;_gi<BEBIDAS.length;_gi++) for(var _ji=0;_ji<BEBIDAS[_gi].items.length;_ji++){ var _b=BEBIDAS[_gi].items[_ji]; if(cart[_b.id]) bevTotal+=cart[_b.id].qty*_b.price; }
+    btn.textContent="Adicionar ao pedido  •  "+fmt(bevTotal);
+  }
+  else       { btn.className="upsell-action-btn inactive"; btn.textContent="Continuar sem bebida"; }
+}
+
+// ── AVALIAÇÕES TICKER ─────────────────────────────────────
+var REVIEWS=[
+  {txt:"Melhor sushi de Juazeiro! Chegou rapido.",     name:"Amanda S.", loc:"Bairro Novo",   ini:"A"},
+  {txt:"Combinado familia serve 3 pessoas. Generoso.", name:"Rafael M.", loc:"Centro",        ini:"R"},
+  {txt:"Atendimento no WhatsApp super rapido!",        name:"Lais P.",   loc:"Joao Paulo II", ini:"L"},
+  {txt:"Me apaixonei no primeiro pedido!",             name:"Bruno T.",  loc:"Lagoa Seca",    ini:"B"},
+  {txt:"Temaki de salmao e de cair o queixo!",         name:"Carol M.",  loc:"Centro",        ini:"C"},
+  {txt:"Hot roll crocante por fora. Divino!",          name:"Thiago A.", loc:"Pirangi",       ini:"T"},
+  {txt:"Entrega em menos de 40 minutos.",              name:"Fernanda R.",loc:"Frei Damiao",  ini:"F"},
+  {txt:"Preco justo, qualidade acima da media.",       name:"Pedro L.",  loc:"Vila Romana",   ini:"P"},
+  {txt:"Sashimi fresquissimo, da pra sentir.",         name:"Juliana C.",loc:"Itaipava",      ini:"J"},
+  {txt:"Minha familia pedimos toda semana!",           name:"Marcos N.", loc:"Sao Francisco", ini:"M"}
+];
+(function(){
+  var track=document.getElementById("tickerTrack"); var outer=document.getElementById("tickerOuter");
+  var all=REVIEWS.concat(REVIEWS);
+  for(var i=0; i<all.length; i++){
+    var r=all[i]; var card=document.createElement("div"); card.className="r-card";
+    var st=document.createElement("div"); st.className="r-stars"; st.textContent="\u2605\u2605\u2605\u2605\u2605";
+    var tx=document.createElement("p"); tx.className="r-txt"; tx.textContent=r.txt;
+    var au=document.createElement("div"); au.className="r-auth";
+    var av=document.createElement("div"); av.className="r-av"; av.textContent=r.ini;
+    var nf=document.createElement("div");
+    var nm=document.createElement("div"); nm.className="r-name"; nm.textContent=r.name;
+    var lc=document.createElement("div"); lc.className="r-loc"; lc.textContent=r.loc;
+    nf.appendChild(nm); nf.appendChild(lc); au.appendChild(av); au.appendChild(nf);
+    card.appendChild(st); card.appendChild(tx); card.appendChild(au); track.appendChild(card);
+  }
+  var pos=0,spd=0.5,drag=false,sx=0,sp2=0,halfW=0,paused=false;
+  function gHalf(){ var cs=track.querySelectorAll(".r-card"); if(!cs.length) return 2000; var w=0; for(var i=0;i<REVIEWS.length;i++) w+=cs[i].offsetWidth+12; return w; }
+  function gX2(e){ return e.touches?e.touches[0].clientX:e.clientX; }
+  function tick(){ if(!drag&&!paused){ pos+=spd; halfW=gHalf(); if(pos>=halfW) pos-=halfW; track.style.transform="translateX("+(-pos)+"px)"; } requestAnimationFrame(tick); }
+  outer.addEventListener("mousedown",  function(e){ drag=true; sx=gX2(e); sp2=pos; outer.style.cursor="grabbing"; paused=true; });
+  outer.addEventListener("touchstart", function(e){ drag=true; sx=gX2(e); sp2=pos; paused=true; },{passive:true});
+  document.addEventListener("mousemove",  function(e){ if(!drag) return; var dx=sx-gX2(e); pos=sp2+dx; halfW=gHalf(); if(pos<0) pos+=halfW; if(pos>=halfW) pos-=halfW; track.style.transform="translateX("+(-pos)+"px)"; });
+  outer.addEventListener("touchmove", function(e){ if(!drag) return; var dx=sx-gX2(e); pos=sp2+dx; halfW=gHalf(); if(pos<0) pos+=halfW; if(pos>=halfW) pos-=halfW; track.style.transform="translateX("+(-pos)+"px)"; },{passive:true});
+  document.addEventListener("mouseup",  function(){ if(!drag) return; drag=false; outer.style.cursor="grab"; setTimeout(function(){ paused=false; },600); });
+  document.addEventListener("touchend", function(){ if(!drag) return; drag=false; setTimeout(function(){ paused=false; },600); });
+  setTimeout(function(){ halfW=gHalf(); tick(); },100);
+  window.addEventListener("load",function(){ halfW=gHalf(); });
+})();
+
+// ── NAVEGAÇÃO ─────────────────────────────────────────────
+function showPage(id){
+  var pages=["pg-main","pg-item","pg-upsell","pg-checkout"];
+  for(var i=0; i<pages.length; i++){
+    var _pel=document.getElementById(pages[i]);
+    if(_pel) _pel.setAttribute("style","display:none");
+  }
+  var pCN=document.getElementById("pg-item-cn"); if(pCN) pCN.style.display="none";
+  var pUCN=document.getElementById("pg-upsell-cn"); if(pUCN) pUCN.style.display="none";
+  var _target=document.getElementById(id);
+  if(_target) _target.setAttribute("style","display:block");
+  document.getElementById("cartBar").classList.remove("show");
+  var _ibb=document.getElementById("itemBottomBar"); if(_ibb) _ibb.style.display=(id==="pg-item")?"block":"none";
+  var _wpp=document.getElementById("wppFixed"); if(_wpp) _wpp.style.display=(id==="pg-checkout")?"block":"none";
+  var _ufu=document.getElementById("upsellFixedBtns"); if(_ufu) _ufu.style.display=(id==="pg-upsell")?"block":"none";
+  var chinesBtn = document.getElementById("menuChinesBtn");
+  if(chinesBtn) chinesBtn.style.display = "none"; // botão flutuante desabilitado
+  window.scrollTo(0,0);
+  if(id==="pg-main"){
+    updateBar();
+    var skel=document.getElementById("carSkeleton");
+    if(skel){ skel.classList.remove("hidden"); setTimeout(function(){ skel.classList.add("hidden"); },80); }
+    if(typeof window.goTo==="function") setTimeout(function(){ window.goTo(window.getCarActiveIdx?window.getCarActiveIdx():0,false); },30);
+  }
+}
+
+// ── CARRINHO / RESUMO ─────────────────────────────────────
+document.getElementById("cartInfo").addEventListener("click",function(){ mostrarResumoModal(); });
+function mostrarResumoModal(){
+  var conteudo=document.getElementById("resumoConteudo"); conteudo.innerHTML="";
+  var keys=Object.keys(cart);
+  if(!keys.length){ conteudo.innerHTML="<p style='color:var(--gray);text-align:center'>Carrinho vazio</p>"; }
+  else { keys.forEach(function(k){ var item=cart[k]; var div=document.createElement("div"); div.style.cssText="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05)"; div.innerHTML="<div><div style='font-size:.8rem;font-weight:600'>"+item.name+"</div><small style='color:var(--gray)'>x"+item.qty+"</small></div><div style='color:var(--gold);font-weight:700;font-size:.85rem'>"+fmt(item.qty*item.price)+"</div>"; conteudo.appendChild(div); }); }
+  var total=keys.reduce(function(sum,k){ return sum+cart[k].qty*cart[k].price; },0);
+  document.getElementById("resumoTotal").textContent=fmt(total);
+  document.getElementById("modal-resumo").classList.add("open");
+  buildResumoQuickBtns();
+}
+
+// ── CHECKOUT ─────────────────────────────────────────────
+var delType="d";
+document.getElementById("btnFinish").addEventListener("click",function(){
+  if(!Object.keys(cart).length) return;
+  var allBevIds=[];
+  for(var gi=0;gi<BEBIDAS.length;gi++) for(var ji=0;ji<BEBIDAS[gi].items.length;ji++) allBevIds.push(BEBIDAS[gi].items[ji].id);
+  if(typeof BEBIDAS_CN!=="undefined") for(var gi2=0;gi2<BEBIDAS_CN.length;gi2++) for(var ji2=0;ji2<BEBIDAS_CN[gi2].items.length;ji2++) allBevIds.push(BEBIDAS_CN[gi2].items[ji2].id);
+  var hasBev=false; for(var i=0;i<allBevIds.length;i++) if(cart[allBevIds[i]]){ hasBev=true; break; }
+  if(hasBev){ doGoCheckout(); return; }
+  var chinesAberto = document.getElementById("pg-chines").classList.contains("open");
+  var temItemCN = false;
+  if(typeof MENU_CN!=="undefined") for(var mi=0;mi<MENU_CN.length;mi++) if(cart[MENU_CN[mi].id]){ temItemCN=true; break; }
+  if(chinesAberto || temItemCN) openUpsellCN(); else openUpsell();
+});
+document.getElementById("btnBackMain").addEventListener("click",function(){ showPage("pg-main"); });
+function atualizaTituloSugestoes(){
+  var titleEl=document.getElementById("sugestoesTitle"); if(!titleEl) return;
+  var itemPrincipal=null;
+  for(var _mi=0;_mi<MENU.length;_mi++){
+    if(cart[MENU[_mi].id]&&cart[MENU[_mi].id].qty>0){ itemPrincipal=MENU[_mi]; break; }
+  }
+  titleEl.textContent=itemPrincipal ? "Quem pediu "+itemPrincipal.name+" levou." : "Quer adicionar?";
+}
+function doGoChinesFromCheckout(){
+  showPage("pg-main");
+  setTimeout(function(){ openChines(); }, 20);
+}
+function doGoCheckout(){
+  window._sugestoesPoll=null;
+  var pgCh=document.getElementById("pg-chines");
+  if(pgCh) pgCh.classList.remove("open");
+  var pgItemCN=document.getElementById("pg-item-cn");
+  if(pgItemCN) pgItemCN.style.display="none";
+  var pgUCN=document.getElementById("pg-upsell-cn");
+  if(pgUCN) pgUCN.style.display="none";
+  document.body.style.overflow="";
+  document.getElementById("cartBar").style.zIndex="";
+  atualizaTituloSugestoes(); buildSugestoes(); showPage("pg-checkout"); renderSum();
+}
+function buildSugestoes(){
+  var grid=document.getElementById("coSugestoesGrid"); grid.innerHTML="";
+  if(!window._sugestoesPoll){
+    window._sugestoesPoll = EXTRAS9.slice(0,3).map(function(ex){ return ex.id; });
+  }
+  var disponiveis=EXTRAS9.filter(function(ex){
+    return window._sugestoesPoll.indexOf(ex.id)>=0 && (!cart[ex.id]||cart[ex.id].qty===0);
+  }).slice(0,2);
+  if(!disponiveis.length){ grid.innerHTML="<p style=\'color:var(--gray);font-size:.78rem;text-align:center;grid-column:1/-1\'>Você já adicionou todos os extras! &#127881;</p>"; return; }
+  disponiveis.forEach(function(s){
+    var card=document.createElement("div"); card.className="co-sugestao-card";
+    card.innerHTML="<div style=\'font-size:1.6rem;margin-bottom:4px\'>" + s.ico + "</div><h5>"+s.name+"</h5><small>"+s.grams+" • +"+fmt(s.price)+"</small><button class=\'btn-sug\' data-id=\'"+s.id+"\' data-price=\'"+s.price+"\' data-name=\'"+s.name.replace(/\'/g,"&#39;")+"\'>" + "Adicionar</button>";
+    grid.appendChild(card);
+  });
+  grid.querySelectorAll(".btn-sug").forEach(function(btn){
+    btn.addEventListener("click",function(){ var id=this.getAttribute("data-id"); var price=parseFloat(this.getAttribute("data-price")); var name=this.getAttribute("data-name"); cartAdd(id,price,1,name); updateBar(); buildSugestoes(); renderSum(); });
+  });
+}
+
+function selDel(t){
+  delType=t;
+  document.getElementById("opt-d").classList.toggle("on",t==="d");
+  document.getElementById("opt-r").classList.toggle("on",t==="r");
+  document.getElementById("opt-m").classList.toggle("on",t==="m");
+  document.getElementById("addrForm").style.display=t==="d"?"block":"none";
+  document.getElementById("freteRow").style.display=t==="d"?"flex":"none";
+  document.getElementById("mesaForm").style.display=t==="m"?"block":"none";
+  renderSum(); checkWppReady();
+}
+function renderSum(){
+  var el=document.getElementById("sumItems"); while(el.firstChild) el.removeChild(el.firstChild);
+  var keys=Object.keys(cart);
+  if(!keys.length){ var p=document.createElement("p"); p.style.cssText="color:var(--gray);font-size:.78rem"; p.textContent="Nenhum item."; el.appendChild(p); return; }
+  for(var i=0; i<keys.length; i++){
+    (function(k){
+      var item=cart[k]; var row=document.createElement("div"); row.className="sum-row";
+      var nm=document.createElement("div"); nm.className="sum-name"; nm.textContent=item.name;
+      var qt=document.createElement("div"); qt.className="sum-qty";
+      var bm=document.createElement("button"); bm.textContent="−";
+      var qn=document.createElement("span"); qn.className="sqn"; qn.textContent=item.qty;
+      var bp=document.createElement("button"); bp.textContent="+";
+      bm.addEventListener("click",function(){ cartAdd(k,cart[k]?cart[k].price:item.price,-1); updateBar(); buildSugestoes(); renderSum(); });
+      bp.addEventListener("click",function(){ cartAdd(k,item.price,1); updateBar(); buildSugestoes(); renderSum(); });
+      qt.appendChild(bm); qt.appendChild(qn); qt.appendChild(bp);
+      var vl=document.createElement("div"); vl.className="sum-val"; vl.textContent=fmt(item.qty*item.price);
+      row.appendChild(nm); row.appendChild(qt); row.appendChild(vl); el.appendChild(row);
+    })(keys[i]);
+  }
+  var sub=0; for(var i=0; i<keys.length; i++) sub+=cart[keys[i]].qty*cart[keys[i]].price;
+  var frete=delType==="d"?5:0;
+  document.getElementById("sumSub").textContent=fmt(sub);
+  document.getElementById("sumFrete").textContent=frete?fmt(frete):"Gr\u00e1tis";
+  document.getElementById("sumTotal").textContent=fmt(sub+frete);
+  atualizaTituloSugestoes();
+}
+function checkWppReady(){
+  var btn=document.getElementById("btnWpp"); if(!btn) return;
+  var nome=document.getElementById("f-nome").value.trim();
+  var pronto=nome.length>0;
+  if(delType==="d"){
+    var b=document.getElementById("f-bairro").value.trim();
+    var r=document.getElementById("f-rua").value.trim();
+    var n=document.getElementById("f-num").value.trim();
+    pronto=pronto&&b.length>0&&r.length>0&&n.length>0;
+  }
+  if(delType==="m"){
+    var mesa=document.getElementById("f-mesa").value.trim();
+    pronto=pronto&&mesa.length>0;
+  }
+  var lbl=btn.querySelector(".wpp-lbl");
+  if(pronto){
+    btn.classList.remove("wpp-disabled");
+    if(lbl) lbl.textContent="Confirmar pelo WhatsApp";
+  } else {
+    btn.classList.add("wpp-disabled");
+    if(lbl) lbl.textContent="Preencha os dados";
+  }
+}
+["f-nome","f-bairro","f-rua","f-num","f-mesa"].forEach(function(id){
+  var el=document.getElementById(id); if(el) el.addEventListener("input",checkWppReady);
+});
+document.getElementById("btnWpp").addEventListener("click",function(){
+  var btn=document.getElementById("btnWpp");
+  if(btn.classList.contains("wpp-disabled")) return;
+  sendWpp();
+});
+function sendWpp(){
+  var nome=document.getElementById("f-nome").value.trim();
+  if(!nome){ alert("Informe seu nome."); document.getElementById("f-nome").focus(); return; }
+  if(delType==="d"){ var b=document.getElementById("f-bairro").value.trim(); var r=document.getElementById("f-rua").value.trim(); var n=document.getElementById("f-num").value.trim(); if(!b||!r||!n){ alert("Preencha o endereco completo."); return; } }
+  if(delType==="m"){ var mesa=document.getElementById("f-mesa").value.trim(); if(!mesa){ alert("Informe o número da mesa."); document.getElementById("f-mesa").focus(); return; } }
+  var keys=Object.keys(cart); if(!keys.length){ alert("Carrinho vazio."); return; }
+  var sub=0; for(var i=0; i<keys.length; i++) sub+=cart[keys[i]].qty*cart[keys[i]].price;
+  var frete=delType==="d"?5:0;
+  var NL="\n"; var msg="Novo Pedido - JuaSushi"+NL+NL+"Nome: "+nome+NL;
+  if(delType==="d") msg+="Endereco: "+document.getElementById("f-rua").value+", n "+document.getElementById("f-num").value+" - "+document.getElementById("f-bairro").value+NL;
+  else if(delType==="m") msg+="Mesa Nº: "+document.getElementById("f-mesa").value+NL;
+  else msg+="Retirada na loja"+NL;
+  var obs=document.getElementById("f-obs").value.trim(); if(obs) msg+="Obs: "+obs+NL;
+  msg+=NL+"Itens:"+NL;
+  for(var i=0; i<keys.length; i++){ var k=keys[i]; msg+="- "+cart[k].name+" x"+cart[k].qty+" = "+fmt(cart[k].qty*cart[k].price)+NL; }
+  if(frete) msg+="Frete: "+fmt(frete)+NL;
+  msg+="Total: "+fmt(sub+frete);
+  window.open("https://wa.me/5574988534600?text="+encodeURIComponent(msg),"_blank");
+}
+
+
+// ── MENU CHINÊS ───────────────────────────────────────────
+
+// ── DADOS EXTRAS E BEBIDAS CHINÊS ──────────────────────────
+var EXTRAS_CN = [
+  {id:"cn-ex-a", name:"Molho Hoisin",    grams:"50ml", price:3,  ico:"&#129372;"},
+  {id:"cn-ex-b", name:"Shoyu",           grams:"50ml", price:3,  ico:"&#127981;"},
+  {id:"cn-ex-c", name:"Óleo de Gergelim",grams:"10ml", price:4,  ico:"&#129514;"},
+  {id:"cn-ex-d", name:"Pimenta Vermelha",grams:"5g",   price:3,  ico:"&#127798;"},
+  {id:"cn-ex-e", name:"Cebolinha",       grams:"10g",  price:2,  ico:"&#127807;"},
+  {id:"cn-ex-f", name:"Gengibre",        grams:"20g",  price:3,  ico:"&#129373;"},
+  {id:"cn-ex-g", name:"Amendoim",        grams:"30g",  price:4,  ico:"&#129372;"},
+  {id:"cn-ex-h", name:"Vinagre de Arroz",grams:"20ml", price:3,  ico:"&#127994;"},
+  {id:"cn-ex-i", name:"Arroz Extra",     grams:"150g", price:6,  ico:"&#127834;"}
+];
+var BEBIDAS_CN = [
+  {cat:"Lata",    id_cat:"lata-cn", ico:"&#127820;", items:[
+    {id:"bcn1",name:"Coca-Cola Lata",  desc:"350ml",price:8},
+    {id:"bcn2",name:"Guaraná Lata",    desc:"350ml",price:7},
+    {id:"bcn3",name:"Chá Gelado",      desc:"350ml",price:9}
+  ]},
+  {cat:"1 Litro", id_cat:"1l-cn",   ico:"&#127866;", items:[
+    {id:"bcn4",name:"Coca-Cola 1L",    desc:"Pet 1L",price:12},
+    {id:"bcn5",name:"Guaraná 1L",      desc:"Pet 1L",price:10}
+  ]},
+  {cat:"2 Litros",id_cat:"2l-cn",   ico:"&#127866;", items:[
+    {id:"bcn6",name:"Coca-Cola 2L",    desc:"Pet 2L",price:16},
+    {id:"bcn7",name:"Guaraná 2L",      desc:"Pet 2L",price:14}
+  ]},
+  {cat:"Sucos",   id_cat:"suco-cn", ico:"&#127818;", items:[
+    {id:"bcn8", name:"Suco Maracujá",  desc:"Natural 500ml",price:12},
+    {id:"bcn9", name:"Suco Laranja",   desc:"Natural 500ml",price:12},
+    {id:"bcn10",name:"Água Mineral",   desc:"500ml",        price:5}
+  ]}
+];
+var currentItemCN = null, savedScrollYCN = 0, curItemBevCatCN = "lata-cn";
+var qtyEntradaCN = 0, extrasEntradaCN = {};
+var MENU_CN = [
+  {id:"cn-e1",cat:"entrada",name:"Rolinho Primavera",desc:"4 uni. Recheados com legumes frescos e carne suína. Crocantes e saborosos.",price:22,badge:"Popular",img:"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&q=80"},
+  {id:"cn-e2",cat:"entrada",name:"Dumpling Vapor",desc:"6 uni. Jiaozi tradicional recheado com porco e gengibre ao vapor.",price:28,badge:"",img:"https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80"},
+  {id:"cn-e3",cat:"entrada",name:"Frango Crocante",desc:"Cubos de frango empanados com molho agridoce artesanal.",price:32,badge:"",img:"https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=400&q=80"},
+  {id:"cn-p1",cat:"prato",name:"Frango Xadrez",desc:"Frango ao molho de pimenta com amendoim tostado e legumes saltados.",price:45,badge:"Clássico",img:"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=80"},
+  {id:"cn-p2",cat:"prato",name:"Carne com Brócolis",desc:"Tiras de contrafilé ao molho de ostra com brócolis e azeite de gergelim.",price:52,badge:"",img:"https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80"},
+  {id:"cn-p3",cat:"prato",name:"Camarão Agridoce",desc:"Camarões grandes ao molho agridoce com pimentão e abacaxi.",price:65,badge:"",img:"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=80"},
+  {id:"cn-p4",cat:"prato",name:"Pato Laqueado",desc:"Pato assado ao mel e molho hoisin. Servido com crepes e cebolinha.",price:89,badge:"Premium",img:"https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=400&q=80"},
+  {id:"cn-r1",cat:"arroz",name:"Arroz Chão Fã",desc:"Arroz frito com ovos, legumes, shoyu e cebolinha verde.",price:28,badge:"",img:"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&q=80"},
+  {id:"cn-r2",cat:"arroz",name:"Lamen Tonkotsu",desc:"Macarrão em caldo de osso suíno rico. Chashu, ovo marinado e nori.",price:42,badge:"Favorito",img:"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&q=80"},
+  {id:"cn-r3",cat:"arroz",name:"Macarrão Lo Mein",desc:"Macarrão wok com frango, legumes e molho de ostras.",price:38,badge:"",img:"https://images.unsplash.com/photo-1555126634-323283e090fa?w=400&q=80"},
+  {id:"cn-s1",cat:"sopa",name:"Sopa Won Ton",desc:"Caldo transparente com won tons de porco e camarão. Refrescante e leve.",price:32,badge:"",img:"https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80"},
+  {id:"cn-s2",cat:"sopa",name:"Sopa Ácida Picante",desc:"Hot & sour soup tradicional com tofu, cogumelo e ovo. Picante.",price:28,badge:"",img:"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=80"},
+];
+var CAT_LABELS_CN = {entrada:"Entradas",prato:"Pratos Principais",arroz:"Arroz & Macarrão",sopa:"Sopas"};
+var CAT_ORDER_CN = ["entrada","prato","arroz","sopa"];
+var curCatCN = "all";
+
+
+// ── MENU CHINÊS JS ────────────────────────────────────────
+
+function scrollToCatCN(titleText){
+  document.querySelectorAll("#chinesCats .cat-btn[data-label]").forEach(function(btn){
+    btn.classList.toggle("on", btn.getAttribute("data-label") === titleText);
+  });
+  scrollingToCatCN = true;
+  clearTimeout(scrollingToCatCNTimer);
+  var pgChines = document.getElementById("pg-chines");
+  var lockSpyCN = function(){
+    clearTimeout(scrollingToCatCNTimer);
+    scrollingToCatCNTimer = setTimeout(function(){
+      pgChines.removeEventListener("scroll", lockSpyCN);
+      scrollingToCatCN = false;
+    }, 150);
+  };
+  pgChines.addEventListener("scroll", lockSpyCN, {passive:true});
+  scrollingToCatCNTimer = setTimeout(function(){
+    pgChines.removeEventListener("scroll", lockSpyCN);
+    scrollingToCatCN = false;
+  }, 1500);
+  setTimeout(function(){
+    var bar = document.getElementById("stickyCatsCN");
+    var offset = 54 + (bar ? bar.offsetHeight : 44) + 4;
+    var titles = document.getElementById("chinesMenuGrid").querySelectorAll(".chines-cat-title");
+    for(var i=0;i<titles.length;i++){
+      if(titles[i].textContent===titleText){
+        var wrap = titles[i].parentElement;
+        pgChines.scrollTo({top: wrap.offsetTop - offset, behavior:"smooth"});
+        break;
+      }
+    }
+  }, 80);
+}
+
+function initCNScrollSpy(){
+  var pgChines = document.getElementById("pg-chines");
+  var bar = document.getElementById("stickyCatsCN");
+  pgChines.addEventListener("scroll", function(){
+    if(scrollingToCatCN) return;
+    var THRESHOLD = 54 + bar.offsetHeight + 8;
+    var titles = document.getElementById("chinesMenuGrid").querySelectorAll(".chines-cat-title");
+    var best = null;
+    for(var i=0;i<titles.length;i++){
+      var rect = titles[i].getBoundingClientRect();
+      if(rect.top <= THRESHOLD) best = titles[i].textContent;
+    }
+    document.querySelectorAll("#chinesCats .cat-btn[data-label]").forEach(function(btn){
+      btn.classList.toggle("on", btn.getAttribute("data-label") === best);
+    });
+  }, {passive:true});
+}
+function buildResumoQuickBtns(){
+  var div = document.getElementById('resumoQuickBtns');
+  if(!div) return;
+  div.innerHTML = '';
+  var isCN = document.getElementById('pg-chines').classList.contains('open');
+  var btnStyle = 'padding:7px 14px;border-radius:50px;background:transparent;font-size:.75rem;font-weight:600;cursor:pointer;font-family:"DM Sans",sans-serif;';
+  var btnMenu = document.createElement('button');
+  btnMenu.style.cssText = btnStyle + (isCN ? 'border:1px solid var(--red);color:var(--red);' : 'border:1px solid rgba(212,168,67,.5);color:var(--gold);');
+  btnMenu.textContent = isCN ? 'Menu Japonês' : 'Menu Chinês';
+  btnMenu.addEventListener('click', function(){
+    document.getElementById('modal-resumo').classList.remove('open');
+    if(isCN){ closeChines(); } else { openChines(); }
+  });
+  div.appendChild(btnMenu);
+  var btnEx = document.createElement('button');
+  btnEx.style.cssText = btnStyle + 'border:1px solid rgba(255,255,255,.15);color:rgba(248,245,239,.6);';
+  btnEx.textContent = 'Extras';
+  btnEx.addEventListener('click', function(){
+    document.getElementById('modal-resumo').classList.remove('open');
+    if(isCN){ closeChines(); }
+    setTimeout(function(){ var s=document.getElementById('sec-menu'); if(s) s.scrollIntoView({behavior:'smooth'}); }, 100);
+  });
+  div.appendChild(btnEx);
+  var btnBev = document.createElement('button');
+  btnBev.style.cssText = btnStyle + 'border:1px solid rgba(255,255,255,.15);color:rgba(248,245,239,.6);';
+  btnBev.textContent = 'Bebidas';
+  btnBev.addEventListener('click', function(){
+    document.getElementById('modal-resumo').classList.remove('open');
+    if(isCN){
+      setTimeout(function(){ var b=document.getElementById('cn-bev-section'); if(b){document.getElementById('pg-chines').scrollTo({top:b.offsetTop-64,behavior:'smooth'});} }, 100);
+    } else {
+      setTimeout(function(){ var b=document.getElementById('bev-section'); if(b) b.scrollIntoView({behavior:'smooth'}); }, 100);
+    }
+  });
+  div.appendChild(btnBev);
+}
+
+function renderChines(){
+  var grid = document.getElementById("chinesMenuGrid");
+  while(grid.firstChild) grid.removeChild(grid.firstChild);
+  var cats = CAT_ORDER_CN;
+  for(var c=0; c<cats.length; c++){
+    var cat=cats[c];
+    var items=MENU_CN.filter(function(m){ return m.cat===cat; });
+    if(!items.length) continue;
+    var tl=document.createElement("div"); tl.className="chines-cat-title"; tl.textContent=CAT_LABELS_CN[cat];
+    var g=document.createElement("div"); g.className="chines-grid";
+    for(var k=0; k<items.length; k++){
+      var m=items[k];
+      var card=document.createElement("div"); card.className="m-card";
+      card.dataset.id=m.id; card.dataset.price=m.price; card.dataset.name=m.name; card.dataset.desc=m.desc||""; card.dataset.img=m.img;
+      var iw=document.createElement("div"); iw.className="m-img";
+      var img=document.createElement("img"); img.src=m.img; img.alt=""; img.loading="lazy"; iw.appendChild(img);
+      if(m.badge){ var bdg=document.createElement("div"); bdg.className="m-badge"; bdg.style.background="#FFD700"; bdg.style.color="#111"; bdg.textContent=m.badge; iw.appendChild(bdg); }
+      card.appendChild(iw);
+      var body=document.createElement("div"); body.className="m-body";
+      var h3=document.createElement("h3"); h3.textContent=m.name; body.appendChild(h3);
+      var p2=document.createElement("p"); p2.textContent=m.desc; body.appendChild(p2);
+      var foot=document.createElement("div"); foot.className="m-foot";
+      var pr=document.createElement("div"); pr.className="m-price"; pr.textContent=fmt(m.price); foot.appendChild(pr);
+      var ba=document.createElement("button"); ba.className="btn-add-cn";
+      var cnQty=cart[m.id]?cart[m.id].qty:0;
+      ba.textContent=cnQty>0?"+1":"Adicionar"; if(cnQty>0) ba.classList.add("is-plus");
+      ba.dataset.id=m.id; ba.dataset.price=m.price; ba.dataset.name=m.name; ba.dataset.desc=m.desc||""; ba.dataset.img=m.img;
+      ba.addEventListener("click",function(e){
+        e.stopPropagation();
+        var id=this.dataset.id,price=parseFloat(this.dataset.price),name=this.dataset.name,desc=this.dataset.desc,img=this.dataset.img;
+        openItemCN(id,price,name,desc,img);
+      });
+      foot.appendChild(ba); body.appendChild(foot); card.appendChild(body);
+      (function(m2){
+        card.addEventListener("click",function(){ openItemCN(m2.id,m2.price,m2.name,m2.desc,m2.img); });
+      })(m);
+      g.appendChild(card);
+    }
+    var catWrapCN=document.createElement("div"); catWrapCN.className="cat-wrap-cn";
+    catWrapCN.appendChild(tl);
+    catWrapCN.appendChild(g);
+    var currentCat=cats[c];
+    if(currentCat==="sopa"){
+      grid.appendChild(catWrapCN);
+      var bevSec=document.createElement("div"); bevSec.id="cn-bev-section"; bevSec.style.cssText="padding:20px 16px 8px";
+      var bevHead=document.createElement("div"); bevHead.className="sec-head"; bevHead.style.textAlign="center";
+      var bevTag=document.createElement("span"); bevTag.className="sec-tag"; bevTag.style.color="var(--gold)"; bevTag.textContent="Para acompanhar";
+      var bevH2=document.createElement("h2"); bevH2.textContent="Bebidas";
+      bevHead.appendChild(bevTag); bevHead.appendChild(bevH2); bevSec.appendChild(bevHead);
+      var bevTabs=document.createElement("div"); bevTabs.className="bev-tabs"; bevTabs.id="cnBevTabs"; bevSec.appendChild(bevTabs);
+      var bevList=document.createElement("div"); bevList.className="bev-list"; bevList.id="cnBevList"; bevList.style.cssText="padding:0 12px"; bevSec.appendChild(bevList);
+      grid.appendChild(bevSec);
+      var curBevCat="lata-cn";
+      function buildCNBevTabs(){
+        var tb=document.getElementById("cnBevTabs"); if(!tb) return;
+        while(tb.firstChild) tb.removeChild(tb.firstChild);
+        for(var i=0;i<BEBIDAS_CN.length;i++){
+          (function(grp){
+            var btn=document.createElement("button"); btn.className="bev-tab"+(grp.id_cat===curBevCat?" on":"");
+            btn.textContent=grp.cat;
+            btn.addEventListener("click",function(){ curBevCat=grp.id_cat; buildCNBevTabs(); buildCNBevList(); });
+            tb.appendChild(btn);
+          })(BEBIDAS_CN[i]);
+        }
+      }
+      function buildCNBevList(){
+        var bl=document.getElementById("cnBevList"); if(!bl) return;
+        while(bl.firstChild) bl.removeChild(bl.firstChild);
+        var grp=null; for(var i=0;i<BEBIDAS_CN.length;i++) if(BEBIDAS_CN[i].id_cat===curBevCat){ grp=BEBIDAS_CN[i]; break; }
+        if(!grp) return;
+        for(var j=0;j<grp.items.length;j++) bl.appendChild(mkBevRow(grp.items[j],grp.ico,false));
+      }
+      buildCNBevTabs(); buildCNBevList();
+    } else {
+      grid.appendChild(catWrapCN);
+    }
+  }
+  var tabs=document.getElementById("chinesCats"); while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  CAT_ORDER_CN.forEach(function(cat){
+    var btn=document.createElement("button"); btn.className="cat-btn"; btn.textContent=CAT_LABELS_CN[cat];
+    btn.setAttribute("data-label", CAT_LABELS_CN[cat]);
+    btn.addEventListener("click",function(){ scrollToCatCN(CAT_LABELS_CN[cat]); });
+    tabs.appendChild(btn);
+  });
+  var bmcn=document.createElement("button"); bmcn.className="cat-btn";
+  bmcn.style.cssText="border-color:var(--red);color:var(--red);";
+  bmcn.textContent="Menu Japonês";
+  bmcn.addEventListener("click",function(){ closeChines(); });
+  tabs.appendChild(bmcn);
+  if(!window._cnScrollSpyInited){ window._cnScrollSpyInited=true; initCNScrollSpy(); }
+  else { window._cnRecalcThreshold && window._cnRecalcThreshold(); }
+
+}
+
+
+// ── ITEM CHINÊS: funções espelho do sushi ──────────────────
+function showPageCN(id){
+  var pages=["pg-item-cn","pg-upsell-cn"];
+  for(var i=0;i<pages.length;i++) document.getElementById(pages[i]).style.display="none";
+  if(id) document.getElementById(id).style.display="block";
+  window.scrollTo(0,0);
+}
+
+function refreshAddBtnCN(){
+  var btn=document.getElementById("btnAddCartCN"); if(!btn||!currentItemCN) return;
+  var qtyP=cart[currentItemCN.id]?cart[currentItemCN.id].qty:0;
+  var extraTotal=0;
+  for(var k in cart){
+    for(var ei=0;ei<EXTRAS_CN.length;ei++) if(EXTRAS_CN[ei].id===k) extraTotal+=cart[k].qty*cart[k].price;
+    for(var gi=0;gi<BEBIDAS_CN.length;gi++) for(var ji=0;ji<BEBIDAS_CN[gi].items.length;ji++){ var bid=BEBIDAS_CN[gi].items[ji].id; if(bid===k) extraTotal+=cart[k].qty*cart[k].price; }
+  }
+  var totalBtn=qtyP*currentItemCN.price+extraTotal;
+  var houveAlteracao=(qtyP!==qtyEntradaCN)||(function(){
+    for(var ci=0;ci<EXTRAS_CN.length;ci++){ var eid=EXTRAS_CN[ci].id; if((cart[eid]?cart[eid].qty:0)!==(extrasEntradaCN[eid]||0)) return true; }
+    for(var bg=0;bg<BEBIDAS_CN.length;bg++) for(var bj=0;bj<BEBIDAS_CN[bg].items.length;bj++){ var bid2=BEBIDAS_CN[bg].items[bj].id; if((cart[bid2]?cart[bid2].qty:0)!==(extrasEntradaCN[bid2]||0)) return true; }
+    return false;
+  })();
+  var itemJaExistia=qtyEntradaCN>0||(function(){ for(var k in extrasEntradaCN) if(extrasEntradaCN[k]>0) return true; return false; })();
+  var adicionouNovo=(qtyP>qtyEntradaCN)||(function(){
+    for(var ai=0;ai<EXTRAS_CN.length;ai++){ var aeid=EXTRAS_CN[ai].id; if((cart[aeid]?cart[aeid].qty:0)>(extrasEntradaCN[aeid]||0)) return true; }
+    for(var ag=0;ag<BEBIDAS_CN.length;ag++) for(var aj=0;aj<BEBIDAS_CN[ag].items.length;aj++){ var abid=BEBIDAS_CN[ag].items[aj].id; if((cart[abid]?cart[abid].qty:0)>(extrasEntradaCN[abid]||0)) return true; }
+    return false;
+  })();
+  if(houveAlteracao&&itemJaExistia){
+    btn.className="btn-add-cart update"; btn.textContent="Atualizar pedido  \u2022  "+fmt(totalBtn);
+  } else if(adicionouNovo){
+    btn.className="btn-add-cart active"; btn.textContent="Adicionar ao pedido  \u2022  "+fmt(totalBtn);
+  } else {
+    btn.className="btn-add-cart inactive"; btn.textContent="Voltar ao menu";
+  }
+}
+
+function buildItemExtrasCN(){
+  var g=document.getElementById("extras9GridCN"); while(g.firstChild) g.removeChild(g.firstChild);
+  for(var i=0;i<EXTRAS_CN.length;i++){
+    var ex=EXTRAS_CN[i]; var div=document.createElement("div"); div.className="ex9"+(cart[ex.id]&&cart[ex.id].qty>0?" has":""); div.id="ex9-"+ex.id;
+    var left=document.createElement("div"); left.className="ex9-left";
+    var ico=document.createElement("span"); ico.className="e-ico"; ico.innerHTML=ex.ico;
+    var inf=document.createElement("div"); inf.className="ex9-info";
+    var h5=document.createElement("h5"); h5.textContent=ex.name; inf.appendChild(h5);
+    var sm=document.createElement("small"); sm.textContent=ex.grams+" +"+fmt(ex.price); inf.appendChild(sm);
+    left.appendChild(ico); left.appendChild(inf); div.appendChild(left); div.appendChild(mkCtr(ex.id,ex.price,false)); g.appendChild(div);
+  }
+}
+
+function buildItemBevTabsCN(){
+  var tabs=document.getElementById("itemBevTabsCN"); while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  for(var i=0;i<BEBIDAS_CN.length;i++){
+    var b=document.createElement("button"); b.className="item-bev-tab"+(BEBIDAS_CN[i].id_cat===curItemBevCatCN?" on":""); b.textContent=BEBIDAS_CN[i].cat;
+    (function(cat){ b.addEventListener("click",function(){ curItemBevCatCN=cat; buildItemBevTabsCN(); buildItemBevListCN(); }); })(BEBIDAS_CN[i].id_cat);
+    tabs.appendChild(b);
+  }
+}
+
+function buildItemBevListCN(){
+  var list=document.getElementById("itemBevListCN"); while(list.firstChild) list.removeChild(list.firstChild);
+  var grupo=null; for(var i=0;i<BEBIDAS_CN.length;i++) if(BEBIDAS_CN[i].id_cat===curItemBevCatCN){ grupo=BEBIDAS_CN[i]; break; }
+  if(!grupo) return;
+  for(var j=0;j<grupo.items.length;j++) list.appendChild(mkBevRow(grupo.items[j],grupo.ico,false));
+}
+
+function openItemCN(id,price,name,desc,img){
+  savedScrollYCN = document.getElementById("pg-chines").scrollTop;
+  currentItemCN = {id:id, price:parseFloat(price), name:name, desc:desc, img:img};
+  NAME_MAP[id] = name; // garante nome correto no carrinho
+  qtyEntradaCN = cart[id]?cart[id].qty:0;
+  extrasEntradaCN = {};
+  for(var ei=0;ei<EXTRAS_CN.length;ei++) extrasEntradaCN[EXTRAS_CN[ei].id]=cart[EXTRAS_CN[ei].id]?cart[EXTRAS_CN[ei].id].qty:0;
+  for(var gi=0;gi<BEBIDAS_CN.length;gi++) for(var ji=0;ji<BEBIDAS_CN[gi].items.length;ji++){ var bid=BEBIDAS_CN[gi].items[ji].id; extrasEntradaCN[bid]=cart[bid]?cart[bid].qty:0; }
+  document.getElementById("itemImgCN").src=img;
+  document.getElementById("itemNameCN").textContent=name;
+  document.getElementById("itemDescCN").textContent=desc;
+  document.getElementById("itemInfoNameCN").textContent=name;
+  document.getElementById("itemInfoPriceCN").textContent=fmt(parseFloat(price));
+  var ctr=document.getElementById("itemMainCtrCN"); while(ctr.firstChild) ctr.removeChild(ctr.firstChild);
+  ctr.appendChild(mkCtr(id,parseFloat(price),false,true));
+  curItemBevCatCN="lata-cn";
+  buildItemExtrasCN(); buildItemBevTabsCN(); buildItemBevListCN();
+  var pgICN = document.getElementById("pg-item-cn");
+  pgICN.style.display = "block";
+  pgICN.scrollTop = 0;
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      pgICN.classList.add("open");
+    });
+  });
+  var bar = document.getElementById("itemBottomBarCN");
+  if(bar) bar.style.display="block";
+  refreshAddBtnCN();
+}
+
+function closeItemCN(){
+  var pgICN=document.getElementById("pg-item-cn");
+  var bar=document.getElementById("itemBottomBarCN");
+  if(bar) bar.style.display="none";
+  pgICN.classList.remove("open");
+  setTimeout(function(){
+    pgICN.style.display="none";
+    document.getElementById("pg-chines").classList.add("open");
+    setTimeout(function(){ document.getElementById("pg-chines").scrollTop=savedScrollYCN; },50);
+    updateBar();
+    renderChines();
+  }, 450);
+}
+
+// ── UPSELL CN ──────────────────────────────────────────────
+var curUpsellBevCatCN = "lata-cn";
+function buildUpsellTabsCN(){
+  var tabs=document.getElementById("upsellBevTabsCN"); if(!tabs) return;
+  while(tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  for(var i=0;i<BEBIDAS_CN.length;i++){
+    var btn=document.createElement("button"); btn.className="bev-tab"+(BEBIDAS_CN[i].id_cat===curUpsellBevCatCN?" on":"");
+    btn.textContent=BEBIDAS_CN[i].cat;
+    (function(cat){ btn.addEventListener("click",function(){ curUpsellBevCatCN=cat; buildUpsellTabsCN(); buildUpsellCN(); }); })(BEBIDAS_CN[i].id_cat);
+    tabs.appendChild(btn);
+  }
+}
+function buildUpsellCN(){
+  var list=document.getElementById("upsellBevListCN"); while(list.firstChild) list.removeChild(list.firstChild);
+  var grupo=null; for(var i=0;i<BEBIDAS_CN.length;i++) if(BEBIDAS_CN[i].id_cat===curUpsellBevCatCN){ grupo=BEBIDAS_CN[i]; break; }
+  if(!grupo) return;
+  for(var j=0;j<grupo.items.length;j++) list.appendChild(mkBevRow(grupo.items[j],grupo.ico,false));
+}
+
+function refreshUpsellBtnCN(){
+  var btn=document.getElementById("btnUpsellSkipCN"); if(!btn) return;
+  var total=0;
+  for(var g=0;g<BEBIDAS_CN.length;g++) for(var j=0;j<BEBIDAS_CN[g].items.length;j++){ var id=BEBIDAS_CN[g].items[j].id; if(cart[id]) total+=cart[id].qty*cart[id].price; }
+  if(total>0){ btn.className="upsell-action-btn active"; btn.textContent="Adicionar ao pedido  •  "+fmt(total); }
+  else { btn.className="upsell-action-btn inactive"; btn.textContent="Continuar sem bebida"; }
+}
+
+function openUpsellCN(){
+  curUpsellBevCatCN="lata-cn";
+  buildUpsellTabsCN(); buildUpsellCN(); refreshUpsellBtnCN();
+  var pgICN=document.getElementById("pg-item-cn");
+  var bar=document.getElementById("itemBottomBarCN");
+  if(bar) bar.style.display="none";
+  pgICN.style.display="none";
+  var pgUCN=document.getElementById("pg-upsell-cn");
+  pgUCN.style.position="fixed";
+  pgUCN.style.inset="0";
+  pgUCN.style.zIndex="900";
+  pgUCN.style.overflowY="auto";
+  pgUCN.style.background="#0A0A0A";
+  pgUCN.style.display="block";
+  window.scrollTo(0,0);
+}
+// ── CARROSSEL CHINÊS ───────────────────────────────────────
+function initCarCN(){
+  var stage   = document.getElementById("carStageCN");
+  var track   = document.getElementById("carTrCN");
+  var overlay = document.getElementById("carTextOverlayCN");
+  if(!stage||!track||!overlay) return;
+  var cards = Array.prototype.slice.call(track.querySelectorAll(".c-card"));
+  var N = cards.length;
+  var activeIdx = 0;
+  var ACTIVE_W, ACTIVE_H, SIDE_W, SIDE_H, FAR_W, FAR_H, GAP;
+
+  var textPanels = [];
+  for(var ti=0;ti<N;ti++){
+    var card0=cards[ti];
+    var panel=document.createElement("div");
+    panel.style.cssText="position:absolute;bottom:0;left:0;padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px;pointer-events:none;z-index:8;transform-origin:bottom left;";
+    var h4=document.createElement("h4");
+    h4.style.cssText="font-family:'Noto Serif JP',serif;font-size:.78rem;font-weight:700;line-height:1.2;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.9);margin:0;";
+    h4.textContent=card0.getAttribute("data-name")||"";
+    var sub=document.createElement("div");
+    sub.style.cssText="font-size:.6rem;color:rgba(255,255,255,.65);";
+    sub.textContent=card0.getAttribute("data-sub")||"";
+    var btn=document.createElement("button");
+    btn.className="btn-add-cn";
+    btn.textContent="Adicionar";
+    btn.style.cssText="pointer-events:all;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s;margin-top:4px;font-size:.72rem;padding:5px 12px;";
+    btn.setAttribute("data-id",   card0.getAttribute("data-id"));
+    btn.setAttribute("data-price",card0.getAttribute("data-price"));
+    btn.setAttribute("data-name", card0.getAttribute("data-name"));
+    btn.setAttribute("data-desc", card0.getAttribute("data-desc"));
+    btn.setAttribute("data-img",  card0.getAttribute("data-img"));
+    btn.addEventListener("click",function(e){
+      e.stopPropagation();
+      var id=this.getAttribute("data-id"),price=parseFloat(this.getAttribute("data-price")),
+          name=this.getAttribute("data-name"),desc=this.getAttribute("data-desc"),img=this.getAttribute("data-img");
+      openItemCN(id,price,name,desc,img);
+    });
+    panel.appendChild(h4); panel.appendChild(sub); panel.appendChild(btn);
+    overlay.appendChild(panel);
+    textPanels.push({el:panel,btn:btn});
+  }
+
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function clamp(v,mn,mx){return Math.min(Math.max(v,mn),mx);}
+
+  function calcSizes(){
+    ACTIVE_H=stage.offsetHeight;
+    ACTIVE_W=Math.round(ACTIVE_H*0.62);
+    SIDE_H=Math.round(ACTIVE_H*0.84); SIDE_W=Math.round(SIDE_H*0.62);
+    FAR_H=Math.round(ACTIVE_H*0.68);  FAR_W=Math.round(FAR_H*0.62);
+    GAP=Math.round(stage.offsetWidth*0.032);
+  }
+
+  function computePositions(){
+    var stageW=stage.offsetWidth, cx=stageW/2, positions=[];
+    for(var i=0;i<N;i++){
+      var dist=i-activeIdx;
+      while(dist>N/2) dist-=N;
+      while(dist<-N/2) dist+=N;
+      var w,h;
+      if(dist===0){w=ACTIVE_W;h=ACTIVE_H;}
+      else if(Math.abs(dist)===1){w=SIDE_W;h=SIDE_H;}
+      else{w=FAR_W;h=FAR_H;}
+      positions.push({i:i,dist:dist,w:w,h:h,x:0});
+    }
+    positions.sort(function(a,b){return a.dist-b.dist;});
+    var activeX=cx-ACTIVE_W/2;
+    for(var j=positions.length-1;j>=0;j--){
+      if(positions[j].dist===0) positions[j].x=activeX;
+      else if(positions[j].dist<0){ var nxt=positions[j+1]; positions[j].x=(nxt?nxt.x:activeX)-positions[j].w-GAP; }
+    }
+    for(var k=0;k<positions.length;k++){
+      if(positions[k].dist>0){ var prv=positions[k-1]; positions[k].x=prv.x+prv.w+GAP; }
+    }
+    return positions;
+  }
+
+  function syncText(){
+    var sr=stage.getBoundingClientRect();
+    for(var i=0;i<N;i++){
+      var card=cards[i],tp=textPanels[i],rect=card.getBoundingClientRect();
+      var relLeft=rect.left-sr.left, relBottom=sr.bottom-rect.bottom;
+      var scale=rect.width/ACTIVE_W; if(scale>1) scale=1;
+      tp.el.style.left=relLeft+"px"; tp.el.style.bottom=relBottom+"px";
+      tp.el.style.width=ACTIVE_W+"px"; tp.el.style.transform="scale("+scale+")";
+      var isActive=card.classList.contains("is-active");
+      tp.el.style.opacity=isActive?"1":(card.classList.contains("is-side")?"0.55":"0.3");
+      tp.btn.style.opacity=isActive?"1":"0";
+      tp.btn.style.transform=isActive?"translateY(0)":"translateY(4px)";
+      tp.btn.style.pointerEvents=isActive?"all":"none";
+    }
+    requestAnimationFrame(syncText);
+  }
+
+  function applyLayout(animated){
+    calcSizes();
+    var positions=computePositions();
+    for(var m=0;m<positions.length;m++){
+      var p=positions[m],el=cards[p.i];
+      el.style.position="absolute"; el.style.width=p.w+"px"; el.style.height=p.h+"px";
+      el.style.top=(ACTIVE_H-p.h)+"px"; el.style.left=p.x+"px";
+      el.style.transition=animated?"left .6s cubic-bezier(.16,1,.3,1),width .6s cubic-bezier(.16,1,.3,1),height .6s cubic-bezier(.16,1,.3,1),top .6s cubic-bezier(.16,1,.3,1),opacity .5s ease,filter .5s ease":"none";
+      el.style.zIndex=p.dist===0?5:(Math.abs(p.dist)===1?3:1);
+      el.classList.remove("is-active","is-side","is-far");
+      if(p.dist===0) el.classList.add("is-active");
+      else if(Math.abs(p.dist)===1) el.classList.add("is-side");
+      else el.classList.add("is-far");
+    }
+  }
+
+  function goTo(idx,animated){ activeIdx=((idx%N)+N)%N; applyLayout(animated!==false); }
+
+  syncText();
+  var dragStartX=0,dragging=false,dragMoved=false,autoRunning=true;
+  setInterval(function(){ if(!autoRunning||dragging||!document.getElementById("pg-chines").classList.contains("open")) return; goTo(activeIdx+1,true); },2800);
+
+  function getClientX(e){return e.touches?e.touches[0].clientX:e.clientX;}
+  stage.addEventListener("mousedown",  function(e){if(e.target.tagName==="BUTTON") return; dragging=true; dragMoved=false; dragStartX=getClientX(e); autoRunning=false; e.preventDefault();});
+  stage.addEventListener("touchstart", function(e){dragging=true; dragMoved=false; dragStartX=getClientX(e); autoRunning=false;},{passive:true});
+  document.addEventListener("mousemove",  function(e){if(!dragging) return; dragMoved=Math.abs(getClientX(e)-dragStartX)>6;});
+  stage.addEventListener("touchmove",    function(e){if(!dragging) return; dragMoved=Math.abs(getClientX(e)-dragStartX)>6;},{passive:true});
+  document.addEventListener("mouseup",   function(e){if(!dragging) return; var dx=getClientX(e)-dragStartX; dragging=false; if(Math.abs(dx)>40) goTo(activeIdx+(dx<0?1:-1),true); setTimeout(function(){autoRunning=true;},1000);});
+  document.addEventListener("touchend",  function(e){if(!dragging) return; var dx=(e.changedTouches?e.changedTouches[0].clientX:dragStartX)-dragStartX; dragging=false; if(Math.abs(dx)>40) goTo(activeIdx+(dx<0?1:-1),true); setTimeout(function(){autoRunning=true;},1000);});
+  for(var ci=0;ci<cards.length;ci++){
+    (function(idx){ cards[idx].addEventListener("click",function(e){ if(dragMoved) return; if(idx!==activeIdx){goTo(idx,true); e.stopPropagation();} }); })(ci);
+  }
+  window.addEventListener("resize",function(){calcSizes(); applyLayout(false);});
+  calcSizes(); goTo(0,false);
+}
+
+function openChines(){
+  renderChines();
+  document.getElementById("pg-chines").classList.add("open");
+  if(!window._carCNInited){ window._carCNInited=true; setTimeout(initCarCN,50); }
+  document.body.style.overflow="hidden";
+  document.getElementById("pg-main").style.overflow="hidden";
+  document.getElementById("cartBar").style.zIndex="850";
+}
+function closeChines(){
+  document.getElementById("pg-chines").classList.remove("open");
+  document.body.style.overflow="";
+  document.getElementById("pg-main").style.overflow="";
+  document.getElementById("cartBar").style.zIndex="";
+  var ms=document.getElementById("modal-sobre"); if(ms) ms.classList.remove("open");
+  var allBtn=document.querySelector('.cat-btn[data-cat="all"]');
+  if(allBtn){ allBtn.click(); }
+  setTimeout(function(){
+    var secMenu=document.getElementById("sec-menu");
+    if(secMenu) secMenu.scrollIntoView({behavior:"smooth",block:"start"});
+  }, 80);
+}
+
+
+// ── LISTENERS PG-ITEM-CN: delegação pura no handler global ──
+document.addEventListener("DOMContentLoaded", function(){ var bcb=document.getElementById("btnChinesBack"); if(bcb) bcb.addEventListener("click", closeChines); });
+
+
+// ── STICKY CATS + SCROLL SPY ────────────────────────────────────────────
+(function(){
+  var bar = document.getElementById("stickyCats");
+  var anchor = document.getElementById("sticky-cats-anchor");
+  var spacer = document.getElementById("stickyCatsSpacer");
+  var NAV_H = 54;
+  var stuck = false;
+
+  function updateSticky(){
+    var rect = anchor.getBoundingClientRect();
+    if(rect.top <= NAV_H && !stuck){
+      stuck = true; bar.classList.add("is-stuck");
+      spacer.style.height = bar.offsetHeight + "px";
+      spacer.classList.add("visible");
+    } else if(rect.top > NAV_H && stuck){
+      stuck = false; bar.classList.remove("is-stuck"); spacer.classList.remove("visible");
+    }
+  }
+
+  function updateActiveCat(){
+    if(scrollingToCat) return;
+    var barH = stuck ? (NAV_H + bar.offsetHeight) : NAV_H;
+    var THRESHOLD = barH + 8;
+    var cats = ["combinado","temaki","hot","sashimi","bebida"];
+    var best = null;
+    for(var i=0;i<cats.length;i++){
+      var id = cats[i]==="bebida" ? "bev-section" : "sec-"+cats[i];
+      var el = document.getElementById(id);
+      if(!el) continue;
+      var top = el.getBoundingClientRect().top;
+      if(top <= THRESHOLD) best = cats[i];
+    }
+    document.querySelectorAll("#stickyCats .cat-btn[data-cat]").forEach(function(btn){
+      btn.classList.toggle("on", btn.getAttribute("data-cat") === best);
+    });
+  }
+
+  window.addEventListener("scroll", function(){ updateSticky(); updateActiveCat(); }, {passive:true});
+  updateSticky(); updateActiveCat();
+})();
+
+</script>
+
+
+<!-- ══ MENU CHINÊS ══════════════════════════════════════ -->
+<!-- ══ ITEM CHINÊS ════════════════════════════════════════ -->
+<div id="pg-item-cn" style="display:none">
+  <div class="item-hero">
+    <img id="itemImgCN" src="" alt="">
+    <button class="item-hero-back" id="btnItemBackCN">&#8592;</button>
+  </div>
+  <div class="item-body">
+    <div class="item-top">
+      <div id="itemNameCN" class="item-name"></div>
+    </div>
+    <p id="itemDescCN" class="item-desc"></p>
+    <div class="item-info-row" id="itemInfoRowCN">
+      <div class="item-info-left">
+        <div class="item-info-name" id="itemInfoNameCN"></div>
+        <div class="item-info-price" id="itemInfoPriceCN"></div>
+      </div>
+      <div id="itemMainCtrCN"></div>
+    </div>
+    <div class="item-sec-lbl">Extras</div>
+    <div class="extras9" id="extras9GridCN"></div>
+    <div class="item-sec-lbl" style="margin-top:22px">Bebidas</div>
+  </div>
+  <div class="item-bev-wrap">
+    <div class="item-bev-tabs" id="itemBevTabsCN"></div>
+    <div id="itemBevListCN" class="bev-list"></div>
+  </div>
+</div>
+
+<!-- Bottom bar CN fora do pg-item-cn para position:fixed funcionar corretamente -->
+<div class="item-bottom-bar" id="itemBottomBarCN" style="z-index:910;display:none">
+  <div class="item-bottom-inner">
+    <button class="btn-add-cart inactive" id="btnAddCartCN">Voltar ao menu</button>
+  </div>
+</div>
+
+<!-- ══ UPSELL BEBIDA CHINÊS ════════════════════════════════ -->
+<div id="pg-upsell-cn" style="display:none">
+  <div class="upsell-head">
+    <h2>Faltou algo para beber? &#127863;</h2>
+  </div>
+  <div class="bev-tabs" id="upsellBevTabsCN" style="margin-bottom:14px"></div>
+  <div class="bev-list" id="upsellBevListCN"></div>
+  <div class="upsell-fixed-btns">
+    <div class="upsell-fixed-inner">
+      <button class="upsell-action-btn inactive" id="btnUpsellSkipCN">Continuar sem bebida</button>
+    </div>
+  </div>
+</div>
+
+<div id="pg-chines">
+  <div class="cn-nav">
+    <div class="nav-logo">Jua<span class="cn-nav-sushi">Sushi</span></div>
+    <button class="nav-btn cn-nav-sobre" onclick="document.getElementById('modal-sobre').classList.add('open')">Sobre</button>
+  </div>
+  <!-- Hero + Botões Menu acima do carrossel -->
+  <div style="padding:28px 16px 0;text-align:center">
+    <div style="font-size:.68rem;font-weight:700;letter-spacing:.17em;color:var(--gold);text-transform:uppercase;margin-bottom:6px">Culin&#225;ria Oriental</div>
+    <h1 style="font-family:'Noto Serif JP',serif;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:900;line-height:1.2;margin-bottom:6px">O <em style="color:var(--gold);font-style:italic">sabor</em> da China<br>sem sair da sua mesa.</h1>
+    <p style="color:rgba(248,245,239,.55);font-size:.88rem;margin-bottom:18px">Pratos tradicionais feitos com temperos aut&#234;nticos</p>
+    <div style="display:flex;gap:10px;justify-content:center">
+      <button class="btn-red" onclick="closeChines()" style="flex:1;max-width:180px;padding:13px 0;font-size:.9rem;font-weight:700;">Menu Japon&#234;s</button>
+      <button class="btn-gold-outline" style="flex:1;max-width:180px;padding:13px 0;font-size:.9rem;font-weight:700;" onclick="scrollToCatCN('Entradas')">Menu Chin&#234;s</button>
+    </div>
+  </div>
+  <!-- CARROSSEL CHINÊS -->
+  <section class="car-section" style="padding:16px 0 20px;background:var(--bg-chines)">
+    <div class="container">
+      <div class="sec-head" style="margin-bottom:12px">
+        <span class="sec-tag" style="color:var(--gold)">Destaques</span>
+        <h2 style="font-size:clamp(1.1rem,3vw,1.6rem)">Os mais pedidos</h2>
+      </div>
+      <div style="position:relative;overflow:hidden;height:200px" id="carStageCN" class="car-stage-cn">
+        <div style="position:absolute;inset:0" id="carTrCN">
+          <div class="c-card" data-id="cn-p1" data-price="45" data-name="Frango Xadrez" data-desc="Frango ao molho de pimenta com amendoim tostado e legumes saltados." data-img="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=640&q=80" data-sub="Frango · Amendoim · Picante">
+            <div class="c-card-img"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=640&q=80" alt="" draggable="false"></div>
+            <div class="c-card-top"><div class="c-price-badge">R$ 45</div></div>
+          </div>
+          <div class="c-card" data-id="cn-r2" data-price="42" data-name="Lamen Tonkotsu" data-desc="Macarrão em caldo de osso suíno rico. Chashu, ovo marinado e nori." data-img="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=640&q=80" data-sub="Chashu · Ovo marinado · Nori">
+            <div class="c-card-img"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=640&q=80" alt="" draggable="false"></div>
+            <div class="c-card-top"><div class="c-price-badge">R$ 42</div></div>
+          </div>
+          <div class="c-card" data-id="cn-e1" data-price="22" data-name="Rolinho Primavera" data-desc="4 uni. Recheados com legumes frescos e carne suína. Crocantes e saborosos." data-img="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=640&q=80" data-sub="4 uni · Crocante · Popular">
+            <div class="c-card-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=640&q=80" alt="" draggable="false"></div>
+            <div class="c-card-top"><div class="c-price-badge">R$ 22</div></div>
+          </div>
+        </div>
+        <div id="carTextOverlayCN" style="position:absolute;inset:0;pointer-events:none;z-index:8;overflow:hidden"></div>
+      </div>
+    </div>
+  </section>
+  <div id="cn-sticky-anchor"></div>
+  <div class="sticky-cats-cn" id="stickyCatsCN">
+    <div class="cat-btns chines-cats" id="chinesCats"></div>
+  </div>
+  <div class="sticky-cats-cn-spacer" id="stickyCatsCNSpacer"></div>
+  <div style="padding:24px 16px 16px;text-align:center">
+    <span class="sec-tag" style="color:var(--gold)">Card&aacute;pio</span>
+    <h2 style="font-family:'Noto Serif JP',serif;font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:900;letter-spacing:-.5px;margin-top:4px">Escolha o seu</h2>
+  </div>
+  <div id="chinesMenuGrid" style="padding:0 16px"></div>
+  <!-- Botões de navegação no rodapé -->
+
+</div>
+</body>
+</html>
